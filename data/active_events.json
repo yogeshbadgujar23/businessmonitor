@@ -1,32 +1,11 @@
 [
     {
-        "name": "MahaBharat International Trade Expo 2026",
-        "type": "domestic",
-        "date": "2026-12-04 to 2026-12-14",
-        "venue": "MMRDA Grounds, BKC, Mumbai",
-        "why_it_matters": "Major Mumbai trade platform connecting regional food processors with national FMCG brands and international buying houses.",
-        "link": "https://www.instagram.com/indianmerchantchamber/p/Db2Vk3eja9W",
-        "start_date": "2026-12-01",
-        "end_date": "2026-12-01"
-    },
-    {
-        "name": "Regenerative Agriculture & Soybean Entrepreneurship Event",
-        "type": "domestic",
-        "date": "2026-12-04 to 2026-12-05",
-        "venue": "Bhopal, Madhya Pradesh",
-        "why_it_matters": "Jointly organized by Solidaridad and ICAR-IISS, focusing on soil health, sustainable agri-inputs, and processing technology.",
-        "link": "https://www.thehindubusinessline.com/economy/agri-business/bhopal-to-host-regenerative-agriculture-soybean-entrepreneurship-events-on-december-4-and-5/article71746159.ece",
-        "start_date": "2026-12-01",
-        "end_date": "2026-12-01"
-    },
-    {
-        "name": "AGROTECH 2026",
-        "type": "domestic",
-        "date": "2026-12-03 to 2026-12-05",
-        "venue": "ICAR – Indian Institute of Sugarcane Research, Lucknow, India",
-        "why_it_matters": "A major agri-food trade event, offering networking opportunities with industry leaders and insights into the future of agriculture and the sugar sector. Relevant for IMM for agricultural insights and potential partnerships, and for Supab Exports for broader agri-food market understanding.",
-        "link": "https://www.linkedin.com/company/indian-council-of-food-and-agriculture-icfa-",
-        "start_date": "2026-12-01",
-        "end_date": "2026-12-01"
+        "name": "World SnackPro Xpo 2026",
+        "start_date": "2026-12-03",
+        "end_date": "2026-12-05",
+        "venue": "Ludhiana Exhibition Centre (LEC), Punjab",
+        "why_it_matters": "North India's premier B2B trade show for snack, bakery, spice, and food processing machinery; excellent for sourcing domestic ingredient buyers and distributors.",
+        "link": "https://www.worldsnackproxpo.com",
+        "type": "domestic"
     }
 ]
