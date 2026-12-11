@@ -1,130 +1,82 @@
-2026-12-10 17:15:08,404 - INFO - === ENV DIAGNOSTICS ===
-2026-12-10 17:15:08,404 - INFO -   GEMINI_API_KEY: SET (len=39, pattern=AIza...6uL0)
-2026-12-10 17:15:08,404 - INFO -   OPENAI_API_KEY: SET (len=164, pattern=sk-p...rUQA)
-2026-12-10 17:15:08,404 - INFO -   TAVILY_API_KEY: SET (len=58, pattern=tvly...GEB2)
-2026-12-10 17:15:08,404 - INFO -   SMTP_EMAIL: SET (len=21, pattern=yoge....com)
-2026-12-10 17:15:08,404 - INFO -   SMTP_PASSWORD: SET (len=16, pattern=qnul...gqvn)
-2026-12-10 17:15:08,405 - INFO - =======================
-2026-12-10 17:15:08,405 - INFO - ============================================================
-2026-12-10 17:15:08,405 - INFO - SUPAB EXPORTS - CLOUD DAILY DIGEST PIPELINE STARTED
-2026-12-10 17:15:08,405 - INFO - ============================================================
-2026-12-10 17:15:08,405 - INFO - [Step 1/5] Deep Scanning Target Regulatory Sites...
-2026-12-10 17:15:08,405 - INFO - Scanning target URL: https://www.dgft.gov.in/CP/...
-2026-12-10 17:15:08,738 - ERROR - Failed to scan target sub-links for https://www.dgft.gov.in/CP/: 403 Client Error: Forbidden for url: https://www.dgft.gov.in/CP/
-2026-12-10 17:15:08,738 - INFO - Found 1 pages to extract on https://www.dgft.gov.in/CP/
-2026-12-10 17:15:08,739 - INFO - Extracting content from https://www.dgft.gov.in/CP/...
-2026-12-10 17:15:08,757 - ERROR - not a 200 response: 403 for URL https://www.dgft.gov.in/CP/
-2026-12-10 17:15:08,757 - INFO - Scraped & cleaned 0 chars of raw text from regulatory targets.
-2026-12-10 17:15:08,757 - INFO - [Step 2/5] Scanning Leading Business Newspapers (The Economic Times, Business Standard, Hindu BusinessLine, Mint, Financial Express)...
-2026-12-10 17:15:08,814 - INFO - Gathering news from leading Indian business newspapers (Economic Times, Business Standard, Hindu BusinessLine, Mint, Financial Express)...
-2026-12-10 17:15:10,950 - INFO - Retrieved 98 relevant business newspaper stories.
-2026-12-10 17:15:10,952 - INFO - Scraped & cleaned 40065 chars of raw text from business newspapers.
-2026-12-10 17:15:10,952 - INFO - [Step 3/5] Conducting 24-Hour Web Intelligence Searches...
-2026-12-10 17:15:10,952 - INFO - Gathering priority handles updates (Social search)...
-2026-12-10 17:15:10,952 - INFO - Tavily Search: '(site:x.com/dgftindia OR site:x.com/CimGOI OR site:x.com/DoC_GoI) 2026-12-10'
-2026-12-10 17:15:12,869 - INFO - Tavily Search: '(site:x.com/FieoHq OR site:x.com/PiyushGoyal OR site:x.com/APEDADOC) 2026-12-10'
-2026-12-10 17:15:16,995 - INFO - Tavily Search: '(site:x.com/AgriGoI OR site:x.com/theresanaiforit OR site:x.com/minmsme) 2026-12-10'
-2026-12-10 17:15:19,255 - INFO - Tavily Search: '(site:linkedin.com/company "Services Export Promotion Council  India" OR site:linkedin.com/company "Mahratta Chamber of Commerce, Industries and Agriculture, Pune") 2026-12-10'
-2026-12-10 17:15:23,065 - INFO - Tavily Search: '(site:linkedin.com/company "Embassy of India, Belgium, Luxembourg & European Union" OR site:linkedin.com/company "World Trade Center Mumbai") 2026-12-10'
-2026-12-10 17:15:25,430 - INFO - Tavily Search: '(site:linkedin.com/company "India SME Forum" OR site:linkedin.com/company/Tradologie OR site:linkedin.com/in/Tradologie) 2026-12-10'
-2026-12-10 17:15:27,582 - INFO - Tavily Search: '(site:linkedin.com/company "Trade Promotion Council of India" OR site:linkedin.com/company "AgriGuru Online") 2026-12-10'
-2026-12-10 17:15:32,002 - INFO - Tavily Search: '(site:linkedin.com/company/EximIndia OR site:linkedin.com/in/EximIndia OR site:linkedin.com/company "Spices Board India") 2026-12-10'
-2026-12-10 17:15:34,320 - INFO - Tavily Search: '(site:linkedin.com/company "Department of Commerce" OR site:linkedin.com/company "India Exim Bank") 2026-12-10'
-2026-12-10 17:15:36,439 - INFO - Tavily Search: '(site:linkedin.com/company/ministry-of-micro-small-and-medium-enterprises-government-of-india OR site:linkedin.com/in/ministry-of-micro-small-and-medium-enterprises-government-of-india OR site:linkedin.com/company "JNPA- Jawaharlal Nehru Port Authority") 2026-12-10'
-2026-12-10 17:15:39,979 - INFO - Tavily Search: '(site:linkedin.com/company "Maritime Analytica" OR site:linkedin.com/company "Container News") 2026-12-10'
-2026-12-10 17:15:47,222 - INFO - Tavily Search: '(site:linkedin.com/company "Export Portal" OR site:linkedin.com/company "Ministry of Food Processing Industries") 2026-12-10'
-2026-12-10 17:15:53,220 - INFO - Tavily Search: '(site:linkedin.com/company "Indian Chamber of Food and Agriculture" OR site:linkedin.com/company "NABARD - National Bank for Agriculture and Rural Development") 2026-12-10'
-2026-12-10 17:15:56,551 - INFO - Tavily Search: '(site:linkedin.com/company "Ministry of Agriculture & Farmers Welfare, Government of India" OR site:linkedin.com/company "FEDERATION OF INDIAN EXPORT ORGANISATIONS") 2026-12-10'
-2026-12-10 17:15:59,626 - INFO - Tavily Search: '(site:linkedin.com/company "The Agricultural and Processed Food Products Export Development Authority" OR site:linkedin.com/company "Indian Spices Exporters Association") 2026-12-10'
-2026-12-10 17:16:03,732 - INFO - Tavily Search: '(site:linkedin.com/company "National Commodity & Derivatives Exchange Portfolio" OR site:linkedin.com/company "All India Food Processors' Association") 2026-12-10'
-2026-12-10 17:16:06,819 - INFO - Tavily Search: '(site:linkedin.com/company/horti-goi OR site:linkedin.com/in/horti-goi) 2026-12-10'
-2026-12-10 17:16:08,870 - INFO - Tavily Search: '(site:instagram.com/indianmerchantchamber OR site:instagram.com/mvirdc_wtcmumbaiindia) 2026-12-10'
-2026-12-10 17:16:11,199 - INFO - Tavily Search: '(site:instagram.com/tradologieworld OR site:instagram.com/indonesiainmumbai) 2026-12-10'
-2026-12-10 17:16:13,248 - INFO - Tavily Search: '(site:instagram.com/turmericboard) 2026-12-10'
-2026-12-10 17:16:16,062 - INFO - Gathering broad market intelligence...
-2026-12-10 17:16:16,062 - INFO - Tavily Search: '"USD/INR" "EUR/INR" exchange rate'
-2026-12-10 17:16:18,384 - INFO - Tavily Search: '("banana price" OR "banana mandi") AND (Jalgaon OR Maharashtra) 2026-12-10'
-2026-12-10 17:16:20,059 - INFO - Tavily Search: '("turmeric price" OR "turmeric mandi") AND (Sangli OR Jalgaon OR Maharashtra) 2026-12-10'
-2026-12-10 17:16:21,744 - INFO - Tavily Search: '("ginger price" OR "garlic price" OR "beetroot price" OR "moringa price") AND (mandi OR Maharashtra) 2026-12-10'
-2026-12-10 17:16:24,154 - INFO - Tavily Search: '("India export policy" OR "DGFT notification" OR "APEDA" OR "customs compliance" OR "FDA import alert" OR "EU RASFF") AND ("dehydrated" OR "spices" OR "agricultural" OR "food") 2026-12-10'
-2026-12-10 17:16:28,756 - INFO - Tavily Search: '("FSSAI manufacturing" OR "FSSAI label" OR "ISO 22000" OR "GMP compliance" OR "Factories Act" OR "pollution compliance") AND "food processing" 2026-12-10'
-2026-12-10 17:16:31,430 - INFO - Tavily Search: '("PMFME scheme" OR "PLI food processing" OR "CFTRI technology" OR "Maharashtra agri processing" OR "CFTRI training") 2026'
-2026-12-10 17:16:33,662 - INFO - Tavily Search: '("banana powder" OR "moringa powder" OR "turmeric powder" OR "beetroot powder" OR "ginger powder" OR "garlic powder" OR "ashwagandha" OR "shatawari") AND ("RFQ" OR "buyer requirement" OR "looking for bulk supplier" OR "raw material buyer" OR site:indiamart.com OR site:tradeindia.com) 2026'
-2026-12-10 17:16:36,584 - INFO - Tavily Search: '("GeM tender" OR "government tender" OR "defence dehydrated" OR "ICDS nutrition" OR "anganwadi food") AND ("dehydrated vegetable" OR "dehydrated fruit" OR "vegetable powder" OR "food powder") 2026'
-2026-12-10 17:16:39,254 - INFO - Tavily Search: '("new product launch" OR "capacity expansion") AND (confectionery OR bakery OR nutraceutical OR "spice blending" OR "ice cream" OR "health food") AND (India OR Maharashtra OR Gujarat OR Karnataka) 2026'
-2026-12-10 17:16:42,966 - INFO - Tavily Search: '("Rajlaxmi Agro Farm" OR "Mevive International" OR "VKL Seasoning" OR "food dehydration unit Jalgaon" OR "dehydrated manufacturer Maharashtra") 2026'
-2026-12-10 17:16:46,380 - INFO - Tavily Search: '("heat pump dryer food" OR "dehydration equipment" OR "CFTRI technology transfer" OR "dryer manufacturer") AND "food processing" 2026'
-2026-12-10 17:16:49,096 - INFO - Tavily Search: '("Agroworld Expo Jalgaon" OR "AAHAR" OR "BioFach India" OR "food safety training" OR "reverse buyer seller meet") AND (food OR agri OR Maharashtra OR Mumbai OR Jalgaon OR Pune) 2026'
-2026-12-10 17:16:53,122 - INFO - Tavily Search: '("banana powder" OR "moringa powder" OR "turmeric powder" OR "beetroot powder" OR "ginger powder" OR "garlic powder" OR "ashwagandha" OR "shatawari") AND ("export tender" OR "APEDA buyer inquiry" OR "importer requirement") 2026'
-2026-12-10 17:16:56,128 - INFO - Tavily Search: '(site:economictimes.indiatimes.com OR site:business-standard.com OR site:thehindubusinessline.com OR site:livemint.com OR site:financialexpress.com) AND ("spices" OR "dehydrated" OR "banana powder" OR "moringa" OR "turmeric" OR "food processing" OR "PMFME" OR "FSSAI" OR "DGFT") 2026-12-10'
-2026-12-10 17:16:58,687 - INFO - Tavily Search: '(site:economictimes.indiatimes.com OR site:business-standard.com OR site:thehindubusinessline.com) AND ("agri export" OR "commodity prices" OR "mandi price" OR "container freight" OR "exim") 2026-12-10'
-2026-12-10 17:17:00,331 - INFO - Tavily Search: '("AI tool Indian exporter" OR "AI market research tool export" OR "AI buyer discovery" OR "AI production planning" OR "AI lab management" OR "AI factory compliance") 2026'
-2026-12-10 17:17:06,231 - INFO - Retrieved & cleaned 40065 chars of broad web search results.
-2026-12-10 17:17:06,231 - INFO - Fetching real-time verified exchange rates from open.er-api.com...
-2026-12-10 17:17:06,689 - INFO - Verified exchange rates - USD/INR: 92.6415, EUR/INR: 100.8008
-2026-12-10 17:17:06,690 - INFO - [Step 4/5] Synthesizing Intelligence with Gemini API...
-2026-12-10 17:17:06,691 - INFO - Attempting daily digest compilation using OpenAI (gpt-4o-mini)...
-2026-12-10 17:17:07,963 - WARNING - OpenAI API call failed: 429 Client Error: Too Many Requests for url: https://api.openai.com/v1/chat/completions. Falling back to Google Gemini...
-2026-12-10 17:17:07,963 - INFO - Attempting daily digest compilation using Google Gemini (gemini-3.6-flash) (Attempt 1/3)...
-2026-12-10 17:17:16,612 - WARNING - Gemini API rate limited (429) on attempt 1: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
-* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 250000, model: gemini-3.6-flash, description: Generate content input tokens per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.
-Please retry in 43.406618443s. [links {
-  description: "Learn more about Gemini API quotas"
-  url: "https://aistudio.google.com/docs/rate-limits"
-}
-, violations {
-  description: "Generate content input tokens per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits."
-  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_input_token_count"
-  quota_id: "GenerateContentInputTokensPerModelPerMinute-FreeTier"
-  quota_dimensions {
-    key: "model"
-    value: "gemini-3.6-flash"
-  }
-  quota_dimensions {
-    key: "location"
-    value: "global"
-  }
-  quota_value: 250000
-}
-, retry_delay {
-  seconds: 43
-}
-]
-2026-12-10 17:17:16,612 - INFO - Waiting 65 seconds before retrying with next model...
-2026-12-10 17:18:21,612 - INFO - Attempting daily digest compilation using Google Gemini (gemini-3.5-flash) (Attempt 2/3)...
-2026-12-10 17:18:28,012 - WARNING - Gemini API rate limited (429) on attempt 2: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
-* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 250000, model: gemini-3.6-flash, description: Generate content input tokens per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.
-Please retry in 32.004555198s. [links {
-  description: "Learn more about Gemini API quotas"
-  url: "https://aistudio.google.com/docs/rate-limits"
-}
-, violations {
-  description: "Generate content input tokens per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits."
-  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_input_token_count"
-  quota_id: "GenerateContentInputTokensPerModelPerMinute-FreeTier"
-  quota_dimensions {
-    key: "model"
-    value: "gemini-3.6-flash"
-  }
-  quota_dimensions {
-    key: "location"
-    value: "global"
-  }
-  quota_value: 250000
-}
-, retry_delay {
-  seconds: 32
-}
-]
-2026-12-10 17:18:28,012 - INFO - Waiting 65 seconds before retrying with next model...
-2026-12-10 17:19:33,012 - INFO - Attempting daily digest compilation using Google Gemini (gemini-2.5-flash) (Attempt 3/3)...
-2026-12-10 17:19:47,351 - INFO - Gemini compilation successful!
-2026-12-10 17:19:47,351 - INFO - Updated active_events.json with 0 active events.
-2026-12-10 17:19:47,353 - INFO - Updated shown_intel.json. Total shown intel URLs: 721
-2026-12-10 17:19:47,353 - INFO - Saved completed markdown digest to /home/runner/work/businessmonitor/businessmonitor/data/2026-12-10/digest.md
-2026-12-10 17:19:47,353 - INFO - [Step 5/5] Delivering Digest Briefing Email...
-2026-12-10 17:19:47,353 - INFO - Sending daily intelligence email to yogeshgujar@gmail.com...
-2026-12-10 17:19:48,827 - INFO - Email delivered successfully!
-2026-12-10 17:19:48,827 - INFO - ============================================================
-2026-12-10 17:19:48,827 - INFO - SUPAB EXPORTS - CLOUD DAILY DIGEST PIPELINE COMPLETED
-2026-12-10 17:19:48,827 - INFO - ============================================================
+2026-12-11 18:38:57,644 - INFO - === ENV DIAGNOSTICS ===
+2026-12-11 18:38:57,645 - INFO -   GEMINI_API_KEY: SET (len=39, pattern=AIza...6uL0)
+2026-12-11 18:38:57,645 - INFO -   OPENAI_API_KEY: SET (len=164, pattern=sk-p...rUQA)
+2026-12-11 18:38:57,645 - INFO -   TAVILY_API_KEY: SET (len=58, pattern=tvly...GEB2)
+2026-12-11 18:38:57,645 - INFO -   SMTP_EMAIL: SET (len=21, pattern=yoge....com)
+2026-12-11 18:38:57,645 - INFO -   SMTP_PASSWORD: SET (len=16, pattern=qnul...gqvn)
+2026-12-11 18:38:57,645 - INFO - =======================
+2026-12-11 18:38:57,645 - INFO - ============================================================
+2026-12-11 18:38:57,645 - INFO - SUPAB EXPORTS - CLOUD DAILY DIGEST PIPELINE STARTED
+2026-12-11 18:38:57,645 - INFO - ============================================================
+2026-12-11 18:38:57,645 - INFO - [Step 1/5] Deep Scanning Target Regulatory Sites...
+2026-12-11 18:38:57,645 - INFO - Scanning target URL: https://www.dgft.gov.in/CP/...
+2026-12-11 18:38:58,912 - INFO - Found 6 pages to extract on https://www.dgft.gov.in/CP/
+2026-12-11 18:38:58,912 - INFO - Extracting content from https://www.dgft.gov.in/CP/#Notification...
+2026-12-11 18:39:00,900 - INFO - Extracting content from https://www.dgft.gov.in/CP/?opt=public-notice...
+2026-12-11 18:39:02,682 - INFO - Extracting content from https://www.dgft.gov.in/CP/#notification...
+2026-12-11 18:39:04,635 - INFO - Extracting content from https://www.dgft.gov.in/CP/...
+2026-12-11 18:39:06,814 - INFO - Extracting content from https://www.dgft.gov.in/CP/#Circular...
+2026-12-11 18:39:09,001 - INFO - Extracting content from https://www.dgft.gov.in/CP/#publicnotice...
+2026-12-11 18:39:11,187 - INFO - Scraped & cleaned 40065 chars of raw text from regulatory targets.
+2026-12-11 18:39:11,188 - INFO - [Step 2/5] Scanning Leading Business Newspapers (The Economic Times, Business Standard, Hindu BusinessLine, Mint, Financial Express)...
+2026-12-11 18:39:11,285 - INFO - Gathering news from leading Indian business newspapers (Economic Times, Business Standard, Hindu BusinessLine, Mint, Financial Express)...
+2026-12-11 18:39:14,053 - INFO - Retrieved 106 relevant business newspaper stories.
+2026-12-11 18:39:14,055 - INFO - Scraped & cleaned 40065 chars of raw text from business newspapers.
+2026-12-11 18:39:14,055 - INFO - [Step 3/5] Conducting 24-Hour Web Intelligence Searches...
+2026-12-11 18:39:14,055 - INFO - Gathering priority handles updates (Social search)...
+2026-12-11 18:39:14,055 - INFO - Tavily Search: '(site:x.com/dgftindia OR site:x.com/CimGOI OR site:x.com/DoC_GoI) 2026-12-11'
+2026-12-11 18:39:18,341 - INFO - Tavily Search: '(site:x.com/FieoHq OR site:x.com/PiyushGoyal OR site:x.com/APEDADOC) 2026-12-11'
+2026-12-11 18:39:21,821 - INFO - Tavily Search: '(site:x.com/AgriGoI OR site:x.com/theresanaiforit OR site:x.com/minmsme) 2026-12-11'
+2026-12-11 18:39:25,318 - INFO - Tavily Search: '(site:linkedin.com/company "Services Export Promotion Council  India" OR site:linkedin.com/company "Mahratta Chamber of Commerce, Industries and Agriculture, Pune") 2026-12-11'
+2026-12-11 18:39:29,596 - INFO - Tavily Search: '(site:linkedin.com/company "Embassy of India, Belgium, Luxembourg & European Union" OR site:linkedin.com/company "World Trade Center Mumbai") 2026-12-11'
+2026-12-11 18:39:32,865 - INFO - Tavily Search: '(site:linkedin.com/company "India SME Forum" OR site:linkedin.com/company/Tradologie OR site:linkedin.com/in/Tradologie) 2026-12-11'
+2026-12-11 18:39:35,243 - INFO - Tavily Search: '(site:linkedin.com/company "Trade Promotion Council of India" OR site:linkedin.com/company "AgriGuru Online") 2026-12-11'
+2026-12-11 18:39:39,445 - INFO - Tavily Search: '(site:linkedin.com/company/EximIndia OR site:linkedin.com/in/EximIndia OR site:linkedin.com/company "Spices Board India") 2026-12-11'
+2026-12-11 18:39:41,820 - INFO - Tavily Search: '(site:linkedin.com/company "Department of Commerce" OR site:linkedin.com/company "India Exim Bank") 2026-12-11'
+2026-12-11 18:39:44,219 - INFO - Tavily Search: '(site:linkedin.com/company/ministry-of-micro-small-and-medium-enterprises-government-of-india OR site:linkedin.com/in/ministry-of-micro-small-and-medium-enterprises-government-of-india OR site:linkedin.com/company "JNPA- Jawaharlal Nehru Port Authority") 2026-12-11'
+2026-12-11 18:39:48,573 - INFO - Tavily Search: '(site:linkedin.com/company "Maritime Analytica" OR site:linkedin.com/company "Container News") 2026-12-11'
+2026-12-11 18:39:50,839 - INFO - Tavily Search: '(site:linkedin.com/company "Export Portal" OR site:linkedin.com/company "Ministry of Food Processing Industries") 2026-12-11'
+2026-12-11 18:39:53,329 - INFO - Tavily Search: '(site:linkedin.com/company "Indian Chamber of Food and Agriculture" OR site:linkedin.com/company "NABARD - National Bank for Agriculture and Rural Development") 2026-12-11'
+2026-12-11 18:39:57,247 - INFO - Tavily Search: '(site:linkedin.com/company "Ministry of Agriculture & Farmers Welfare, Government of India" OR site:linkedin.com/company "FEDERATION OF INDIAN EXPORT ORGANISATIONS") 2026-12-11'
+2026-12-11 18:40:01,159 - INFO - Tavily Search: '(site:linkedin.com/company "The Agricultural and Processed Food Products Export Development Authority" OR site:linkedin.com/company "Indian Spices Exporters Association") 2026-12-11'
+2026-12-11 18:40:04,098 - INFO - Tavily Search: '(site:linkedin.com/company "National Commodity & Derivatives Exchange Portfolio" OR site:linkedin.com/company "All India Food Processors' Association") 2026-12-11'
+2026-12-11 18:40:07,415 - INFO - Tavily Search: '(site:linkedin.com/company/horti-goi OR site:linkedin.com/in/horti-goi) 2026-12-11'
+2026-12-11 18:40:10,098 - INFO - Tavily Search: '(site:instagram.com/indianmerchantchamber OR site:instagram.com/mvirdc_wtcmumbaiindia) 2026-12-11'
+2026-12-11 18:40:14,427 - INFO - Tavily Search: '(site:instagram.com/tradologieworld OR site:instagram.com/indonesiainmumbai) 2026-12-11'
+2026-12-11 18:40:17,858 - INFO - Tavily Search: '(site:instagram.com/turmericboard) 2026-12-11'
+2026-12-11 18:40:21,015 - INFO - Gathering broad market intelligence...
+2026-12-11 18:40:21,015 - INFO - Tavily Search: '"USD/INR" "EUR/INR" exchange rate'
+2026-12-11 18:40:23,193 - INFO - Tavily Search: '("banana price" OR "banana mandi") AND (Jalgaon OR Maharashtra) 2026-12-11'
+2026-12-11 18:40:25,894 - INFO - Tavily Search: '("turmeric price" OR "turmeric mandi") AND (Sangli OR Jalgaon OR Maharashtra) 2026-12-11'
+2026-12-11 18:40:27,520 - INFO - Tavily Search: '("ginger price" OR "garlic price" OR "beetroot price" OR "moringa price") AND (mandi OR Maharashtra) 2026-12-11'
+2026-12-11 18:40:31,149 - INFO - Tavily Search: '("India export policy" OR "DGFT notification" OR "APEDA" OR "customs compliance" OR "FDA import alert" OR "EU RASFF") AND ("dehydrated" OR "spices" OR "agricultural" OR "food") 2026-12-11'
+2026-12-11 18:40:34,849 - INFO - Tavily Search: '("FSSAI manufacturing" OR "FSSAI label" OR "ISO 22000" OR "GMP compliance" OR "Factories Act" OR "pollution compliance") AND "food processing" 2026-12-11'
+2026-12-11 18:40:37,929 - INFO - Tavily Search: '("PMFME scheme" OR "PLI food processing" OR "CFTRI technology" OR "Maharashtra agri processing" OR "CFTRI training") 2026'
+2026-12-11 18:40:40,399 - INFO - Tavily Search: '("banana powder" OR "moringa powder" OR "turmeric powder" OR "beetroot powder" OR "ginger powder" OR "garlic powder" OR "ashwagandha" OR "shatawari") AND ("RFQ" OR "buyer requirement" OR "looking for bulk supplier" OR "raw material buyer" OR site:indiamart.com OR site:tradeindia.com) 2026'
+2026-12-11 18:40:43,910 - INFO - Tavily Search: '("GeM tender" OR "government tender" OR "defence dehydrated" OR "ICDS nutrition" OR "anganwadi food") AND ("dehydrated vegetable" OR "dehydrated fruit" OR "vegetable powder" OR "food powder") 2026'
+2026-12-11 18:40:46,459 - INFO - Tavily Search: '("new product launch" OR "capacity expansion") AND (confectionery OR bakery OR nutraceutical OR "spice blending" OR "ice cream" OR "health food") AND (India OR Maharashtra OR Gujarat OR Karnataka) 2026'
+2026-12-11 18:40:48,789 - INFO - Tavily Search: '("Rajlaxmi Agro Farm" OR "Mevive International" OR "VKL Seasoning" OR "food dehydration unit Jalgaon" OR "dehydrated manufacturer Maharashtra") 2026'
+2026-12-11 18:40:54,157 - INFO - Tavily Search: '("heat pump dryer food" OR "dehydration equipment" OR "CFTRI technology transfer" OR "dryer manufacturer") AND "food processing" 2026'
+2026-12-11 18:40:57,664 - INFO - Tavily Search: '("Agroworld Expo Jalgaon" OR "AAHAR" OR "BioFach India" OR "food safety training" OR "reverse buyer seller meet") AND (food OR agri OR Maharashtra OR Mumbai OR Jalgaon OR Pune) 2026'
+2026-12-11 18:41:02,637 - INFO - Tavily Search: '("banana powder" OR "moringa powder" OR "turmeric powder" OR "beetroot powder" OR "ginger powder" OR "garlic powder" OR "ashwagandha" OR "shatawari") AND ("export tender" OR "APEDA buyer inquiry" OR "importer requirement") 2026'
+2026-12-11 18:41:06,320 - INFO - Tavily Search: '(site:economictimes.indiatimes.com OR site:business-standard.com OR site:thehindubusinessline.com OR site:livemint.com OR site:financialexpress.com) AND ("spices" OR "dehydrated" OR "banana powder" OR "moringa" OR "turmeric" OR "food processing" OR "PMFME" OR "FSSAI" OR "DGFT") 2026-12-11'
+2026-12-11 18:41:11,168 - INFO - Tavily Search: '(site:economictimes.indiatimes.com OR site:business-standard.com OR site:thehindubusinessline.com) AND ("agri export" OR "commodity prices" OR "mandi price" OR "container freight" OR "exim") 2026-12-11'
+2026-12-11 18:41:12,854 - INFO - Tavily Search: '("AI tool Indian exporter" OR "AI market research tool export" OR "AI buyer discovery" OR "AI production planning" OR "AI lab management" OR "AI factory compliance") 2026'
+2026-12-11 18:41:15,466 - INFO - Retrieved & cleaned 40065 chars of broad web search results.
+2026-12-11 18:41:15,466 - INFO - Fetching real-time verified exchange rates from open.er-api.com...
+2026-12-11 18:41:15,992 - INFO - Verified exchange rates - USD/INR: 92.8399, EUR/INR: 100.3264
+2026-12-11 18:41:15,992 - INFO - [Step 4/5] Synthesizing Intelligence with Gemini API...
+2026-12-11 18:41:15,993 - INFO - Attempting daily digest compilation using OpenAI (gpt-4o-mini)...
+2026-12-11 18:41:17,278 - WARNING - OpenAI API call failed: 429 Client Error: Too Many Requests for url: https://api.openai.com/v1/chat/completions. Falling back to Google Gemini...
+2026-12-11 18:41:17,279 - INFO - Attempting daily digest compilation using Google Gemini (gemini-3.6-flash) (Attempt 1/3)...
+2026-12-11 18:42:43,901 - INFO - Gemini compilation successful!
+2026-12-11 18:42:43,901 - INFO - Updated active_events.json with 1 active events.
+2026-12-11 18:42:43,902 - INFO - Updated shown_tools.json. Total shown tools: 166
+2026-12-11 18:42:43,903 - INFO - Updated shown_intel.json. Total shown intel URLs: 724
+2026-12-11 18:42:43,903 - INFO - Saved completed markdown digest to /home/runner/work/businessmonitor/businessmonitor/data/2026-12-11/digest.md
+2026-12-11 18:42:43,903 - INFO - [Step 5/5] Delivering Digest Briefing Email...
+2026-12-11 18:42:43,903 - INFO - Sending daily intelligence email to yogeshgujar@gmail.com...
+2026-12-11 18:42:45,075 - INFO - Email delivered successfully!
+2026-12-11 18:42:45,076 - INFO - ============================================================
+2026-12-11 18:42:45,076 - INFO - SUPAB EXPORTS - CLOUD DAILY DIGEST PIPELINE COMPLETED
+2026-12-11 18:42:45,076 - INFO - ============================================================
