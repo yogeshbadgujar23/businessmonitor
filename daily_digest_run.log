@@ -1,277 +1,192 @@
-2026-12-29 09:58:51,374 - INFO - === ENV DIAGNOSTICS ===
-2026-12-29 09:58:51,374 - INFO -   GEMINI_API_KEY: SET (len=39, pattern=AIza...6uL0)
-2026-12-29 09:58:51,374 - INFO -   OPENAI_API_KEY: SET (len=164, pattern=sk-p...rUQA)
-2026-12-29 09:58:51,374 - INFO -   TAVILY_API_KEY: SET (len=58, pattern=tvly...GEB2)
-2026-12-29 09:58:51,374 - INFO -   SMTP_EMAIL: SET (len=21, pattern=yoge....com)
-2026-12-29 09:58:51,374 - INFO -   SMTP_PASSWORD: SET (len=16, pattern=qnul...gqvn)
-2026-12-29 09:58:51,374 - INFO - =======================
-2026-12-29 09:58:51,374 - INFO - ============================================================
-2026-12-29 09:58:51,374 - INFO - SUPAB EXPORTS - CLOUD DAILY DIGEST PIPELINE STARTED
-2026-12-29 09:58:51,374 - INFO - ============================================================
-2026-12-29 09:58:51,374 - INFO - [Step 1/5] Deep Scanning Target Regulatory Sites...
-2026-12-29 09:58:51,374 - INFO - Scanning target URL: https://www.dgft.gov.in/CP/...
-2026-12-29 09:58:51,707 - ERROR - Failed to scan target sub-links for https://www.dgft.gov.in/CP/: 403 Client Error: Forbidden for url: https://www.dgft.gov.in/CP/
-2026-12-29 09:58:51,707 - INFO - Found 1 pages to extract on https://www.dgft.gov.in/CP/
-2026-12-29 09:58:51,707 - INFO - Extracting content from https://www.dgft.gov.in/CP/...
-2026-12-29 09:58:51,806 - ERROR - not a 200 response: 403 for URL https://www.dgft.gov.in/CP/
-2026-12-29 09:58:51,806 - INFO - Scraped & cleaned 0 chars of raw text from regulatory targets.
-2026-12-29 09:58:51,806 - INFO - [Step 2/5] Scanning Leading Business Newspapers (The Economic Times, Business Standard, Hindu BusinessLine, Mint, Financial Express)...
-2026-12-29 09:58:51,825 - INFO - Gathering news from leading Indian business newspapers (Economic Times, Business Standard, Hindu BusinessLine, Mint, Financial Express)...
-2026-12-29 09:58:52,970 - WARNING - Failed to fetch newspaper feed 'Business Standard (Economy & Policy)': HTTP Error 403: Forbidden
-2026-12-29 09:58:53,054 - WARNING - Failed to fetch newspaper feed 'Business Standard (Markets & Commodities)': HTTP Error 403: Forbidden
-2026-12-29 09:58:54,111 - INFO - Retrieved 63 relevant business newspaper stories.
-2026-12-29 09:58:54,113 - INFO - Scraped & cleaned 40064 chars of raw text from business newspapers.
-2026-12-29 09:58:54,113 - INFO - [Step 3/5] Conducting 24-Hour Web Intelligence Searches...
-2026-12-29 09:58:54,114 - INFO - Gathering priority handles updates (Social search)...
-2026-12-29 09:58:54,114 - INFO - Tavily Search: '(site:x.com/dgftindia OR site:x.com/CimGOI OR site:x.com/DoC_GoI) 2026-12-29'
-2026-12-29 09:58:55,560 - INFO - Tavily Search: '(site:x.com/FieoHq OR site:x.com/PiyushGoyal OR site:x.com/APEDADOC) 2026-12-29'
-2026-12-29 09:58:55,657 - ERROR - Tavily search failed for '(site:x.com/FieoHq OR site:x.com/PiyushGoyal OR site:x.com/APEDADOC) 2026-12-29': 432 Client Error:  for url: https://api.tavily.com/search. Falling back to DuckDuckGo.
-2026-12-29 09:58:55,657 - INFO - DuckDuckGo Search: '(site:x.com/FieoHq OR site:x.com/PiyushGoyal OR site:x.com/APEDADOC) 2026-12-29'
-2026-12-29 09:58:55,890 - INFO - response: https://www.bing.com/search?q=%28site%3Ax.com%2FFieoHq+OR+site%3Ax.com%2FPiyushGoyal+OR+site%3Ax.com%2FAPEDADOC%29+2026-12-29&filters=ex1%3A%22ez1%22 200
-2026-12-29 09:58:56,959 - INFO - Tavily Search: '(site:x.com/AgriGoI OR site:x.com/theresanaiforit OR site:x.com/minmsme) 2026-12-29'
-2026-12-29 09:58:57,070 - ERROR - Tavily search failed for '(site:x.com/AgriGoI OR site:x.com/theresanaiforit OR site:x.com/minmsme) 2026-12-29': 432 Client Error:  for url: https://api.tavily.com/search. Falling back to DuckDuckGo.
-2026-12-29 09:58:57,070 - INFO - DuckDuckGo Search: '(site:x.com/AgriGoI OR site:x.com/theresanaiforit OR site:x.com/minmsme) 2026-12-29'
-2026-12-29 09:58:57,159 - INFO - response: https://www.bing.com/search?q=%28site%3Ax.com%2FAgriGoI+OR+site%3Ax.com%2Ftheresanaiforit+OR+site%3Ax.com%2Fminmsme%29+2026-12-29&filters=ex1%3A%22ez1%22 200
-2026-12-29 09:58:58,227 - INFO - Tavily Search: '(site:linkedin.com/company "Services Export Promotion Council  India" OR site:linkedin.com/company "Mahratta Chamber of Commerce, Industries and Agriculture, Pune") 2026-12-29'
-2026-12-29 09:58:58,358 - ERROR - Tavily search failed for '(site:linkedin.com/company "Services Export Promotion Council  India" OR site:linkedin.com/company "Mahratta Chamber of Commerce, Industries and Agriculture, Pune") 2026-12-29': 432 Client Error:  for url: https://api.tavily.com/search. Falling back to DuckDuckGo.
-2026-12-29 09:58:58,358 - INFO - DuckDuckGo Search: '(site:linkedin.com/company "Services Export Promotion Council  India" OR site:linkedin.com/company "Mahratta Chamber of Commerce, Industries and Agriculture, Pune") 2026-12-29'
-2026-12-29 09:58:58,451 - INFO - response: https://www.bing.com/search?q=%28site%3Alinkedin.com%2Fcompany+%22Services+Export+Promotion+Council++India%22+OR+site%3Alinkedin.com%2Fcompany+%22Mahratta+Chamber+of+Commerce%2C+Industries+and+Agriculture%2C+Pune%22%29+2026-12-29&filters=ex1%3A%22ez1%22 200
-2026-12-29 09:58:59,537 - INFO - Tavily Search: '(site:linkedin.com/company "Embassy of India, Belgium, Luxembourg & European Union" OR site:linkedin.com/company "World Trade Center Mumbai") 2026-12-29'
-2026-12-29 09:58:59,636 - ERROR - Tavily search failed for '(site:linkedin.com/company "Embassy of India, Belgium, Luxembourg & European Union" OR site:linkedin.com/company "World Trade Center Mumbai") 2026-12-29': 432 Client Error:  for url: https://api.tavily.com/search. Falling back to DuckDuckGo.
-2026-12-29 09:58:59,636 - INFO - DuckDuckGo Search: '(site:linkedin.com/company "Embassy of India, Belgium, Luxembourg & European Union" OR site:linkedin.com/company "World Trade Center Mumbai") 2026-12-29'
-2026-12-29 09:58:59,715 - INFO - response: https://www.bing.com/search?q=%28site%3Alinkedin.com%2Fcompany+%22Embassy+of+India%2C+Belgium%2C+Luxembourg+%26+European+Union%22+OR+site%3Alinkedin.com%2Fcompany+%22World+Trade+Center+Mumbai%22%29+2026-12-29&filters=ex1%3A%22ez1%22 200
-2026-12-29 09:59:00,781 - INFO - Tavily Search: '(site:linkedin.com/company "India SME Forum" OR site:linkedin.com/company/Tradologie OR site:linkedin.com/in/Tradologie) 2026-12-29'
-2026-12-29 09:59:00,883 - ERROR - Tavily search failed for '(site:linkedin.com/company "India SME Forum" OR site:linkedin.com/company/Tradologie OR site:linkedin.com/in/Tradologie) 2026-12-29': 432 Client Error:  for url: https://api.tavily.com/search. Falling back to DuckDuckGo.
-2026-12-29 09:59:00,883 - INFO - DuckDuckGo Search: '(site:linkedin.com/company "India SME Forum" OR site:linkedin.com/company/Tradologie OR site:linkedin.com/in/Tradologie) 2026-12-29'
-2026-12-29 09:59:00,995 - INFO - response: https://www.bing.com/search?q=%28site%3Alinkedin.com%2Fcompany+%22India+SME+Forum%22+OR+site%3Alinkedin.com%2Fcompany%2FTradologie+OR+site%3Alinkedin.com%2Fin%2FTradologie%29+2026-12-29&filters=ex1%3A%22ez1%22 200
-2026-12-29 09:59:02,095 - INFO - Tavily Search: '(site:linkedin.com/company "Trade Promotion Council of India" OR site:linkedin.com/company "AgriGuru Online") 2026-12-29'
-2026-12-29 09:59:02,255 - ERROR - Tavily search failed for '(site:linkedin.com/company "Trade Promotion Council of India" OR site:linkedin.com/company "AgriGuru Online") 2026-12-29': 432 Client Error:  for url: https://api.tavily.com/search. Falling back to DuckDuckGo.
-2026-12-29 09:59:02,255 - INFO - DuckDuckGo Search: '(site:linkedin.com/company "Trade Promotion Council of India" OR site:linkedin.com/company "AgriGuru Online") 2026-12-29'
-2026-12-29 09:59:02,344 - INFO - response: https://www.bing.com/search?q=%28site%3Alinkedin.com%2Fcompany+%22Trade+Promotion+Council+of+India%22+OR+site%3Alinkedin.com%2Fcompany+%22AgriGuru+Online%22%29+2026-12-29&filters=ex1%3A%22ez1%22 200
-2026-12-29 09:59:03,406 - INFO - Tavily Search: '(site:linkedin.com/company/EximIndia OR site:linkedin.com/in/EximIndia OR site:linkedin.com/company "Spices Board India") 2026-12-29'
-2026-12-29 09:59:03,518 - ERROR - Tavily search failed for '(site:linkedin.com/company/EximIndia OR site:linkedin.com/in/EximIndia OR site:linkedin.com/company "Spices Board India") 2026-12-29': 432 Client Error:  for url: https://api.tavily.com/search. Falling back to DuckDuckGo.
-2026-12-29 09:59:03,518 - INFO - DuckDuckGo Search: '(site:linkedin.com/company/EximIndia OR site:linkedin.com/in/EximIndia OR site:linkedin.com/company "Spices Board India") 2026-12-29'
-2026-12-29 09:59:03,606 - INFO - response: https://www.bing.com/search?q=%28site%3Alinkedin.com%2Fcompany%2FEximIndia+OR+site%3Alinkedin.com%2Fin%2FEximIndia+OR+site%3Alinkedin.com%2Fcompany+%22Spices+Board+India%22%29+2026-12-29&filters=ex1%3A%22ez1%22 200
-2026-12-29 09:59:04,672 - INFO - Tavily Search: '(site:linkedin.com/company "Department of Commerce" OR site:linkedin.com/company "India Exim Bank") 2026-12-29'
-2026-12-29 09:59:04,780 - ERROR - Tavily search failed for '(site:linkedin.com/company "Department of Commerce" OR site:linkedin.com/company "India Exim Bank") 2026-12-29': 432 Client Error:  for url: https://api.tavily.com/search. Falling back to DuckDuckGo.
-2026-12-29 09:59:04,780 - INFO - DuckDuckGo Search: '(site:linkedin.com/company "Department of Commerce" OR site:linkedin.com/company "India Exim Bank") 2026-12-29'
-2026-12-29 09:59:04,862 - INFO - response: https://www.bing.com/search?q=%28site%3Alinkedin.com%2Fcompany+%22Department+of+Commerce%22+OR+site%3Alinkedin.com%2Fcompany+%22India+Exim+Bank%22%29+2026-12-29&filters=ex1%3A%22ez1%22 200
-2026-12-29 09:59:05,923 - INFO - Tavily Search: '(site:linkedin.com/company/ministry-of-micro-small-and-medium-enterprises-government-of-india OR site:linkedin.com/in/ministry-of-micro-small-and-medium-enterprises-government-of-india OR site:linkedin.com/company "JNPA- Jawaharlal Nehru Port Authority") 2026-12-29'
-2026-12-29 09:59:06,062 - ERROR - Tavily search failed for '(site:linkedin.com/company/ministry-of-micro-small-and-medium-enterprises-government-of-india OR site:linkedin.com/in/ministry-of-micro-small-and-medium-enterprises-government-of-india OR site:linkedin.com/company "JNPA- Jawaharlal Nehru Port Authority") 2026-12-29': 432 Client Error:  for url: https://api.tavily.com/search. Falling back to DuckDuckGo.
-2026-12-29 09:59:06,062 - INFO - DuckDuckGo Search: '(site:linkedin.com/company/ministry-of-micro-small-and-medium-enterprises-government-of-india OR site:linkedin.com/in/ministry-of-micro-small-and-medium-enterprises-government-of-india OR site:linkedin.com/company "JNPA- Jawaharlal Nehru Port Authority") 2026-12-29'
-2026-12-29 09:59:06,181 - INFO - response: https://www.bing.com/search?q=%28site%3Alinkedin.com%2Fcompany%2Fministry-of-micro-small-and-medium-enterprises-government-of-india+OR+site%3Alinkedin.com%2Fin%2Fministry-of-micro-small-and-medium-enterprises-government-of-india+OR+site%3Alinkedin.com%2Fcompany+%22JNPA-+Jawaharlal+Nehru+Port+Authority%22%29+2026-12-29&filters=ex1%3A%22ez1%22 200
-2026-12-29 09:59:07,209 - INFO - Tavily Search: '(site:linkedin.com/company "Maritime Analytica" OR site:linkedin.com/company "Container News") 2026-12-29'
-2026-12-29 09:59:07,358 - ERROR - Tavily search failed for '(site:linkedin.com/company "Maritime Analytica" OR site:linkedin.com/company "Container News") 2026-12-29': 432 Client Error:  for url: https://api.tavily.com/search. Falling back to DuckDuckGo.
-2026-12-29 09:59:07,358 - INFO - DuckDuckGo Search: '(site:linkedin.com/company "Maritime Analytica" OR site:linkedin.com/company "Container News") 2026-12-29'
-2026-12-29 09:59:07,448 - INFO - response: https://www.bing.com/search?q=%28site%3Alinkedin.com%2Fcompany+%22Maritime+Analytica%22+OR+site%3Alinkedin.com%2Fcompany+%22Container+News%22%29+2026-12-29&filters=ex1%3A%22ez1%22 200
-2026-12-29 09:59:08,505 - INFO - Tavily Search: '(site:linkedin.com/company "Export Portal" OR site:linkedin.com/company "Ministry of Food Processing Industries") 2026-12-29'
-2026-12-29 09:59:08,622 - ERROR - Tavily search failed for '(site:linkedin.com/company "Export Portal" OR site:linkedin.com/company "Ministry of Food Processing Industries") 2026-12-29': 432 Client Error:  for url: https://api.tavily.com/search. Falling back to DuckDuckGo.
-2026-12-29 09:59:08,622 - INFO - DuckDuckGo Search: '(site:linkedin.com/company "Export Portal" OR site:linkedin.com/company "Ministry of Food Processing Industries") 2026-12-29'
-2026-12-29 09:59:08,723 - INFO - response: https://www.bing.com/search?q=%28site%3Alinkedin.com%2Fcompany+%22Export+Portal%22+OR+site%3Alinkedin.com%2Fcompany+%22Ministry+of+Food+Processing+Industries%22%29+2026-12-29&filters=ex1%3A%22ez1%22 200
-2026-12-29 09:59:09,778 - INFO - Tavily Search: '(site:linkedin.com/company "Indian Chamber of Food and Agriculture" OR site:linkedin.com/company "NABARD - National Bank for Agriculture and Rural Development") 2026-12-29'
-2026-12-29 09:59:09,876 - ERROR - Tavily search failed for '(site:linkedin.com/company "Indian Chamber of Food and Agriculture" OR site:linkedin.com/company "NABARD - National Bank for Agriculture and Rural Development") 2026-12-29': 432 Client Error:  for url: https://api.tavily.com/search. Falling back to DuckDuckGo.
-2026-12-29 09:59:09,876 - INFO - DuckDuckGo Search: '(site:linkedin.com/company "Indian Chamber of Food and Agriculture" OR site:linkedin.com/company "NABARD - National Bank for Agriculture and Rural Development") 2026-12-29'
-2026-12-29 09:59:09,957 - INFO - response: https://www.bing.com/search?q=%28site%3Alinkedin.com%2Fcompany+%22Indian+Chamber+of+Food+and+Agriculture%22+OR+site%3Alinkedin.com%2Fcompany+%22NABARD+-+National+Bank+for+Agriculture+and+Rural+Development%22%29+2026-12-29&filters=ex1%3A%22ez1%22 200
-2026-12-29 09:59:11,031 - INFO - Tavily Search: '(site:linkedin.com/company "Ministry of Agriculture & Farmers Welfare, Government of India" OR site:linkedin.com/company "FEDERATION OF INDIAN EXPORT ORGANISATIONS") 2026-12-29'
-2026-12-29 09:59:11,135 - ERROR - Tavily search failed for '(site:linkedin.com/company "Ministry of Agriculture & Farmers Welfare, Government of India" OR site:linkedin.com/company "FEDERATION OF INDIAN EXPORT ORGANISATIONS") 2026-12-29': 432 Client Error:  for url: https://api.tavily.com/search. Falling back to DuckDuckGo.
-2026-12-29 09:59:11,135 - INFO - DuckDuckGo Search: '(site:linkedin.com/company "Ministry of Agriculture & Farmers Welfare, Government of India" OR site:linkedin.com/company "FEDERATION OF INDIAN EXPORT ORGANISATIONS") 2026-12-29'
-2026-12-29 09:59:11,215 - INFO - response: https://www.bing.com/search?q=%28site%3Alinkedin.com%2Fcompany+%22Ministry+of+Agriculture+%26+Farmers+Welfare%2C+Government+of+India%22+OR+site%3Alinkedin.com%2Fcompany+%22FEDERATION+OF+INDIAN+EXPORT+ORGANISATIONS%22%29+2026-12-29&filters=ex1%3A%22ez1%22 200
-2026-12-29 09:59:12,282 - INFO - Tavily Search: '(site:linkedin.com/company "The Agricultural and Processed Food Products Export Development Authority" OR site:linkedin.com/company "Indian Spices Exporters Association") 2026-12-29'
-2026-12-29 09:59:12,407 - ERROR - Tavily search failed for '(site:linkedin.com/company "The Agricultural and Processed Food Products Export Development Authority" OR site:linkedin.com/company "Indian Spices Exporters Association") 2026-12-29': 432 Client Error:  for url: https://api.tavily.com/search. Falling back to DuckDuckGo.
-2026-12-29 09:59:12,407 - INFO - DuckDuckGo Search: '(site:linkedin.com/company "The Agricultural and Processed Food Products Export Development Authority" OR site:linkedin.com/company "Indian Spices Exporters Association") 2026-12-29'
-2026-12-29 09:59:12,495 - INFO - response: https://www.bing.com/search?q=%28site%3Alinkedin.com%2Fcompany+%22The+Agricultural+and+Processed+Food+Products+Export+Development+Authority%22+OR+site%3Alinkedin.com%2Fcompany+%22Indian+Spices+Exporters+Association%22%29+2026-12-29&filters=ex1%3A%22ez1%22 200
-2026-12-29 09:59:13,573 - INFO - Tavily Search: '(site:linkedin.com/company "National Commodity & Derivatives Exchange Portfolio" OR site:linkedin.com/company "All India Food Processors' Association") 2026-12-29'
-2026-12-29 09:59:13,667 - ERROR - Tavily search failed for '(site:linkedin.com/company "National Commodity & Derivatives Exchange Portfolio" OR site:linkedin.com/company "All India Food Processors' Association") 2026-12-29': 432 Client Error:  for url: https://api.tavily.com/search. Falling back to DuckDuckGo.
-2026-12-29 09:59:13,667 - INFO - DuckDuckGo Search: '(site:linkedin.com/company "National Commodity & Derivatives Exchange Portfolio" OR site:linkedin.com/company "All India Food Processors' Association") 2026-12-29'
-2026-12-29 09:59:13,754 - INFO - response: https://www.bing.com/search?q=%28site%3Alinkedin.com%2Fcompany+%22National+Commodity+%26+Derivatives+Exchange+Portfolio%22+OR+site%3Alinkedin.com%2Fcompany+%22All+India+Food+Processors%27+Association%22%29+2026-12-29&filters=ex1%3A%22ez1%22 200
-2026-12-29 09:59:14,829 - INFO - Tavily Search: '(site:linkedin.com/company/horti-goi OR site:linkedin.com/in/horti-goi) 2026-12-29'
-2026-12-29 09:59:14,942 - ERROR - Tavily search failed for '(site:linkedin.com/company/horti-goi OR site:linkedin.com/in/horti-goi) 2026-12-29': 432 Client Error:  for url: https://api.tavily.com/search. Falling back to DuckDuckGo.
-2026-12-29 09:59:14,942 - INFO - DuckDuckGo Search: '(site:linkedin.com/company/horti-goi OR site:linkedin.com/in/horti-goi) 2026-12-29'
-2026-12-29 09:59:15,061 - INFO - response: https://www.bing.com/search?q=%28site%3Alinkedin.com%2Fcompany%2Fhorti-goi+OR+site%3Alinkedin.com%2Fin%2Fhorti-goi%29+2026-12-29&filters=ex1%3A%22ez1%22 200
-2026-12-29 09:59:16,099 - INFO - Tavily Search: '(site:instagram.com/indianmerchantchamber OR site:instagram.com/mvirdc_wtcmumbaiindia) 2026-12-29'
-2026-12-29 09:59:16,236 - ERROR - Tavily search failed for '(site:instagram.com/indianmerchantchamber OR site:instagram.com/mvirdc_wtcmumbaiindia) 2026-12-29': 432 Client Error:  for url: https://api.tavily.com/search. Falling back to DuckDuckGo.
-2026-12-29 09:59:16,236 - INFO - DuckDuckGo Search: '(site:instagram.com/indianmerchantchamber OR site:instagram.com/mvirdc_wtcmumbaiindia) 2026-12-29'
-2026-12-29 09:59:16,345 - INFO - response: https://www.bing.com/search?q=%28site%3Ainstagram.com%2Findianmerchantchamber+OR+site%3Ainstagram.com%2Fmvirdc_wtcmumbaiindia%29+2026-12-29&filters=ex1%3A%22ez1%22 200
-2026-12-29 09:59:17,411 - INFO - Tavily Search: '(site:instagram.com/tradologieworld OR site:instagram.com/indonesiainmumbai) 2026-12-29'
-2026-12-29 09:59:17,525 - ERROR - Tavily search failed for '(site:instagram.com/tradologieworld OR site:instagram.com/indonesiainmumbai) 2026-12-29': 432 Client Error:  for url: https://api.tavily.com/search. Falling back to DuckDuckGo.
-2026-12-29 09:59:17,525 - INFO - DuckDuckGo Search: '(site:instagram.com/tradologieworld OR site:instagram.com/indonesiainmumbai) 2026-12-29'
-2026-12-29 09:59:17,693 - INFO - response: https://www.bing.com/search?q=%28site%3Ainstagram.com%2Ftradologieworld+OR+site%3Ainstagram.com%2Findonesiainmumbai%29+2026-12-29&filters=ex1%3A%22ez1%22 200
-2026-12-29 09:59:18,811 - INFO - Tavily Search: '(site:instagram.com/turmericboard) 2026-12-29'
-2026-12-29 09:59:18,933 - ERROR - Tavily search failed for '(site:instagram.com/turmericboard) 2026-12-29': 432 Client Error:  for url: https://api.tavily.com/search. Falling back to DuckDuckGo.
-2026-12-29 09:59:18,933 - INFO - DuckDuckGo Search: '(site:instagram.com/turmericboard) 2026-12-29'
-2026-12-29 09:59:19,018 - INFO - response: https://www.bing.com/search?q=%28site%3Ainstagram.com%2Fturmericboard%29+2026-12-29&filters=ex1%3A%22ez1%22 200
-2026-12-29 09:59:20,072 - INFO - Gathering broad market intelligence...
-2026-12-29 09:59:20,072 - INFO - Tavily Search: '"USD/INR" "EUR/INR" exchange rate'
-2026-12-29 09:59:20,170 - ERROR - Tavily search failed for '"USD/INR" "EUR/INR" exchange rate': 432 Client Error:  for url: https://api.tavily.com/search. Falling back to DuckDuckGo.
-2026-12-29 09:59:20,170 - INFO - DuckDuckGo Search: '"USD/INR" "EUR/INR" exchange rate'
-2026-12-29 09:59:20,268 - INFO - response: https://www.bing.com/search?q=%22USD%2FINR%22+%22EUR%2FINR%22+exchange+rate&filters=ex1%3A%22ez1%22 200
-2026-12-29 09:59:21,320 - INFO - Tavily Search: '("banana price" OR "banana mandi") AND (Jalgaon OR Maharashtra) 2026-12-29'
-2026-12-29 09:59:21,416 - ERROR - Tavily search failed for '("banana price" OR "banana mandi") AND (Jalgaon OR Maharashtra) 2026-12-29': 432 Client Error:  for url: https://api.tavily.com/search. Falling back to DuckDuckGo.
-2026-12-29 09:59:21,416 - INFO - DuckDuckGo Search: '("banana price" OR "banana mandi") AND (Jalgaon OR Maharashtra) 2026-12-29'
-2026-12-29 09:59:21,517 - INFO - response: https://www.bing.com/search?q=%28%22banana+price%22+OR+%22banana+mandi%22%29+AND+%28Jalgaon+OR+Maharashtra%29+2026-12-29&filters=ex1%3A%22ez1%22 200
-2026-12-29 09:59:22,579 - INFO - Tavily Search: '("turmeric price" OR "turmeric mandi") AND (Sangli OR Jalgaon OR Maharashtra) 2026-12-29'
-2026-12-29 09:59:22,681 - ERROR - Tavily search failed for '("turmeric price" OR "turmeric mandi") AND (Sangli OR Jalgaon OR Maharashtra) 2026-12-29': 432 Client Error:  for url: https://api.tavily.com/search. Falling back to DuckDuckGo.
-2026-12-29 09:59:22,681 - INFO - DuckDuckGo Search: '("turmeric price" OR "turmeric mandi") AND (Sangli OR Jalgaon OR Maharashtra) 2026-12-29'
-2026-12-29 09:59:22,768 - INFO - response: https://www.bing.com/search?q=%28%22turmeric+price%22+OR+%22turmeric+mandi%22%29+AND+%28Sangli+OR+Jalgaon+OR+Maharashtra%29+2026-12-29&filters=ex1%3A%22ez1%22 200
-2026-12-29 09:59:23,833 - INFO - Tavily Search: '("ginger price" OR "garlic price" OR "beetroot price" OR "moringa price") AND (mandi OR Maharashtra) 2026-12-29'
-2026-12-29 09:59:23,955 - ERROR - Tavily search failed for '("ginger price" OR "garlic price" OR "beetroot price" OR "moringa price") AND (mandi OR Maharashtra) 2026-12-29': 432 Client Error:  for url: https://api.tavily.com/search. Falling back to DuckDuckGo.
-2026-12-29 09:59:23,955 - INFO - DuckDuckGo Search: '("ginger price" OR "garlic price" OR "beetroot price" OR "moringa price") AND (mandi OR Maharashtra) 2026-12-29'
-2026-12-29 09:59:24,035 - INFO - response: https://www.bing.com/search?q=%28%22ginger+price%22+OR+%22garlic+price%22+OR+%22beetroot+price%22+OR+%22moringa+price%22%29+AND+%28mandi+OR+Maharashtra%29+2026-12-29&filters=ex1%3A%22ez1%22 200
-2026-12-29 09:59:25,097 - INFO - Tavily Search: '("India export policy" OR "DGFT notification" OR "APEDA" OR "customs compliance" OR "FDA import alert" OR "EU RASFF") AND ("dehydrated" OR "spices" OR "agricultural" OR "food") 2026-12-29'
-2026-12-29 09:59:25,194 - ERROR - Tavily search failed for '("India export policy" OR "DGFT notification" OR "APEDA" OR "customs compliance" OR "FDA import alert" OR "EU RASFF") AND ("dehydrated" OR "spices" OR "agricultural" OR "food") 2026-12-29': 432 Client Error:  for url: https://api.tavily.com/search. Falling back to DuckDuckGo.
-2026-12-29 09:59:25,195 - INFO - DuckDuckGo Search: '("India export policy" OR "DGFT notification" OR "APEDA" OR "customs compliance" OR "FDA import alert" OR "EU RASFF") AND ("dehydrated" OR "spices" OR "agricultural" OR "food") 2026-12-29'
-2026-12-29 09:59:25,295 - INFO - response: https://www.bing.com/search?q=%28%22India+export+policy%22+OR+%22DGFT+notification%22+OR+%22APEDA%22+OR+%22customs+compliance%22+OR+%22FDA+import+alert%22+OR+%22EU+RASFF%22%29+AND+%28%22dehydrated%22+OR+%22spices%22+OR+%22agricultural%22+OR+%22food%22%29+2026-12-29&filters=ex1%3A%22ez1%22 200
-2026-12-29 09:59:26,363 - INFO - Tavily Search: '("FSSAI manufacturing" OR "FSSAI label" OR "ISO 22000" OR "GMP compliance" OR "Factories Act" OR "pollution compliance") AND "food processing" 2026-12-29'
-2026-12-29 09:59:26,477 - ERROR - Tavily search failed for '("FSSAI manufacturing" OR "FSSAI label" OR "ISO 22000" OR "GMP compliance" OR "Factories Act" OR "pollution compliance") AND "food processing" 2026-12-29': 432 Client Error:  for url: https://api.tavily.com/search. Falling back to DuckDuckGo.
-2026-12-29 09:59:26,477 - INFO - DuckDuckGo Search: '("FSSAI manufacturing" OR "FSSAI label" OR "ISO 22000" OR "GMP compliance" OR "Factories Act" OR "pollution compliance") AND "food processing" 2026-12-29'
-2026-12-29 09:59:26,563 - INFO - response: https://www.bing.com/search?q=%28%22FSSAI+manufacturing%22+OR+%22FSSAI+label%22+OR+%22ISO+22000%22+OR+%22GMP+compliance%22+OR+%22Factories+Act%22+OR+%22pollution+compliance%22%29+AND+%22food+processing%22+2026-12-29&filters=ex1%3A%22ez1%22 200
-2026-12-29 09:59:27,633 - INFO - Tavily Search: '("PMFME scheme" OR "PLI food processing" OR "CFTRI technology" OR "Maharashtra agri processing" OR "CFTRI training") 2026'
-2026-12-29 09:59:27,734 - ERROR - Tavily search failed for '("PMFME scheme" OR "PLI food processing" OR "CFTRI technology" OR "Maharashtra agri processing" OR "CFTRI training") 2026': 432 Client Error:  for url: https://api.tavily.com/search. Falling back to DuckDuckGo.
-2026-12-29 09:59:27,734 - INFO - DuckDuckGo Search: '("PMFME scheme" OR "PLI food processing" OR "CFTRI technology" OR "Maharashtra agri processing" OR "CFTRI training") 2026'
-2026-12-29 09:59:27,819 - INFO - response: https://www.bing.com/search?q=%28%22PMFME+scheme%22+OR+%22PLI+food+processing%22+OR+%22CFTRI+technology%22+OR+%22Maharashtra+agri+processing%22+OR+%22CFTRI+training%22%29+2026&filters=ex1%3A%22ez1%22 200
-2026-12-29 09:59:29,128 - INFO - Tavily Search: '("banana powder" OR "moringa powder" OR "turmeric powder" OR "beetroot powder" OR "ginger powder" OR "garlic powder" OR "ashwagandha" OR "shatawari") AND ("RFQ" OR "buyer requirement" OR "looking for bulk supplier" OR "raw material buyer" OR site:indiamart.com OR site:tradeindia.com) 2026'
-2026-12-29 09:59:29,260 - ERROR - Tavily search failed for '("banana powder" OR "moringa powder" OR "turmeric powder" OR "beetroot powder" OR "ginger powder" OR "garlic powder" OR "ashwagandha" OR "shatawari") AND ("RFQ" OR "buyer requirement" OR "looking for bulk supplier" OR "raw material buyer" OR site:indiamart.com OR site:tradeindia.com) 2026': 432 Client Error:  for url: https://api.tavily.com/search. Falling back to DuckDuckGo.
-2026-12-29 09:59:29,261 - INFO - DuckDuckGo Search: '("banana powder" OR "moringa powder" OR "turmeric powder" OR "beetroot powder" OR "ginger powder" OR "garlic powder" OR "ashwagandha" OR "shatawari") AND ("RFQ" OR "buyer requirement" OR "looking for bulk supplier" OR "raw material buyer" OR site:indiamart.com OR site:tradeindia.com) 2026'
-2026-12-29 09:59:29,347 - INFO - response: https://www.bing.com/search?q=%28%22banana+powder%22+OR+%22moringa+powder%22+OR+%22turmeric+powder%22+OR+%22beetroot+powder%22+OR+%22ginger+powder%22+OR+%22garlic+powder%22+OR+%22ashwagandha%22+OR+%22shatawari%22%29+AND+%28%22RFQ%22+OR+%22buyer+requirement%22+OR+%22looking+for+bulk+supplier%22+OR+%22raw+material+buyer%22+OR+site%3Aindiamart.com+OR+site%3Atradeindia.com%29+2026&filters=ex1%3A%22ez1%22 200
-2026-12-29 09:59:30,397 - INFO - Tavily Search: '("GeM tender" OR "government tender" OR "defence dehydrated" OR "ICDS nutrition" OR "anganwadi food") AND ("dehydrated vegetable" OR "dehydrated fruit" OR "vegetable powder" OR "food powder") 2026'
-2026-12-29 09:59:30,492 - ERROR - Tavily search failed for '("GeM tender" OR "government tender" OR "defence dehydrated" OR "ICDS nutrition" OR "anganwadi food") AND ("dehydrated vegetable" OR "dehydrated fruit" OR "vegetable powder" OR "food powder") 2026': 432 Client Error:  for url: https://api.tavily.com/search. Falling back to DuckDuckGo.
-2026-12-29 09:59:30,492 - INFO - DuckDuckGo Search: '("GeM tender" OR "government tender" OR "defence dehydrated" OR "ICDS nutrition" OR "anganwadi food") AND ("dehydrated vegetable" OR "dehydrated fruit" OR "vegetable powder" OR "food powder") 2026'
-2026-12-29 09:59:30,633 - INFO - response: https://www.bing.com/search?q=%28%22GeM+tender%22+OR+%22government+tender%22+OR+%22defence+dehydrated%22+OR+%22ICDS+nutrition%22+OR+%22anganwadi+food%22%29+AND+%28%22dehydrated+vegetable%22+OR+%22dehydrated+fruit%22+OR+%22vegetable+powder%22+OR+%22food+powder%22%29+2026&filters=ex1%3A%22ez1%22 200
-2026-12-29 09:59:31,655 - INFO - Tavily Search: '("new product launch" OR "capacity expansion") AND (confectionery OR bakery OR nutraceutical OR "spice blending" OR "ice cream" OR "health food") AND (India OR Maharashtra OR Gujarat OR Karnataka) 2026'
-2026-12-29 09:59:31,772 - ERROR - Tavily search failed for '("new product launch" OR "capacity expansion") AND (confectionery OR bakery OR nutraceutical OR "spice blending" OR "ice cream" OR "health food") AND (India OR Maharashtra OR Gujarat OR Karnataka) 2026': 432 Client Error:  for url: https://api.tavily.com/search. Falling back to DuckDuckGo.
-2026-12-29 09:59:31,772 - INFO - DuckDuckGo Search: '("new product launch" OR "capacity expansion") AND (confectionery OR bakery OR nutraceutical OR "spice blending" OR "ice cream" OR "health food") AND (India OR Maharashtra OR Gujarat OR Karnataka) 2026'
-2026-12-29 09:59:31,855 - INFO - response: https://www.bing.com/search?q=%28%22new+product+launch%22+OR+%22capacity+expansion%22%29+AND+%28confectionery+OR+bakery+OR+nutraceutical+OR+%22spice+blending%22+OR+%22ice+cream%22+OR+%22health+food%22%29+AND+%28India+OR+Maharashtra+OR+Gujarat+OR+Karnataka%29+2026&filters=ex1%3A%22ez1%22 200
-2026-12-29 09:59:32,901 - INFO - Tavily Search: '("Rajlaxmi Agro Farm" OR "Mevive International" OR "VKL Seasoning" OR "food dehydration unit Jalgaon" OR "dehydrated manufacturer Maharashtra") 2026'
-2026-12-29 09:59:33,003 - ERROR - Tavily search failed for '("Rajlaxmi Agro Farm" OR "Mevive International" OR "VKL Seasoning" OR "food dehydration unit Jalgaon" OR "dehydrated manufacturer Maharashtra") 2026': 432 Client Error:  for url: https://api.tavily.com/search. Falling back to DuckDuckGo.
-2026-12-29 09:59:33,003 - INFO - DuckDuckGo Search: '("Rajlaxmi Agro Farm" OR "Mevive International" OR "VKL Seasoning" OR "food dehydration unit Jalgaon" OR "dehydrated manufacturer Maharashtra") 2026'
-2026-12-29 09:59:33,089 - INFO - response: https://www.bing.com/search?q=%28%22Rajlaxmi+Agro+Farm%22+OR+%22Mevive+International%22+OR+%22VKL+Seasoning%22+OR+%22food+dehydration+unit+Jalgaon%22+OR+%22dehydrated+manufacturer+Maharashtra%22%29+2026&filters=ex1%3A%22ez1%22 200
-2026-12-29 09:59:34,152 - INFO - Tavily Search: '("heat pump dryer food" OR "dehydration equipment" OR "CFTRI technology transfer" OR "dryer manufacturer") AND "food processing" 2026'
-2026-12-29 09:59:34,396 - ERROR - Tavily search failed for '("heat pump dryer food" OR "dehydration equipment" OR "CFTRI technology transfer" OR "dryer manufacturer") AND "food processing" 2026': 432 Client Error:  for url: https://api.tavily.com/search. Falling back to DuckDuckGo.
-2026-12-29 09:59:34,396 - INFO - DuckDuckGo Search: '("heat pump dryer food" OR "dehydration equipment" OR "CFTRI technology transfer" OR "dryer manufacturer") AND "food processing" 2026'
-2026-12-29 09:59:34,512 - INFO - response: https://www.bing.com/search?q=%28%22heat+pump+dryer+food%22+OR+%22dehydration+equipment%22+OR+%22CFTRI+technology+transfer%22+OR+%22dryer+manufacturer%22%29+AND+%22food+processing%22+2026&filters=ex1%3A%22ez1%22 200
-2026-12-29 09:59:35,552 - INFO - Tavily Search: '("Agroworld Expo Jalgaon" OR "AAHAR" OR "BioFach India" OR "food safety training" OR "reverse buyer seller meet") AND (food OR agri OR Maharashtra OR Mumbai OR Jalgaon OR Pune) 2026'
-2026-12-29 09:59:35,648 - ERROR - Tavily search failed for '("Agroworld Expo Jalgaon" OR "AAHAR" OR "BioFach India" OR "food safety training" OR "reverse buyer seller meet") AND (food OR agri OR Maharashtra OR Mumbai OR Jalgaon OR Pune) 2026': 432 Client Error:  for url: https://api.tavily.com/search. Falling back to DuckDuckGo.
-2026-12-29 09:59:35,648 - INFO - DuckDuckGo Search: '("Agroworld Expo Jalgaon" OR "AAHAR" OR "BioFach India" OR "food safety training" OR "reverse buyer seller meet") AND (food OR agri OR Maharashtra OR Mumbai OR Jalgaon OR Pune) 2026'
-2026-12-29 09:59:35,734 - INFO - response: https://www.bing.com/search?q=%28%22Agroworld+Expo+Jalgaon%22+OR+%22AAHAR%22+OR+%22BioFach+India%22+OR+%22food+safety+training%22+OR+%22reverse+buyer+seller+meet%22%29+AND+%28food+OR+agri+OR+Maharashtra+OR+Mumbai+OR+Jalgaon+OR+Pune%29+2026&filters=ex1%3A%22ez1%22 200
-2026-12-29 09:59:36,801 - INFO - Tavily Search: '("banana powder" OR "moringa powder" OR "turmeric powder" OR "beetroot powder" OR "ginger powder" OR "garlic powder" OR "ashwagandha" OR "shatawari") AND ("export tender" OR "APEDA buyer inquiry" OR "importer requirement") 2026'
-2026-12-29 09:59:36,900 - ERROR - Tavily search failed for '("banana powder" OR "moringa powder" OR "turmeric powder" OR "beetroot powder" OR "ginger powder" OR "garlic powder" OR "ashwagandha" OR "shatawari") AND ("export tender" OR "APEDA buyer inquiry" OR "importer requirement") 2026': 432 Client Error:  for url: https://api.tavily.com/search. Falling back to DuckDuckGo.
-2026-12-29 09:59:36,900 - INFO - DuckDuckGo Search: '("banana powder" OR "moringa powder" OR "turmeric powder" OR "beetroot powder" OR "ginger powder" OR "garlic powder" OR "ashwagandha" OR "shatawari") AND ("export tender" OR "APEDA buyer inquiry" OR "importer requirement") 2026'
-2026-12-29 09:59:36,987 - INFO - response: https://www.bing.com/search?q=%28%22banana+powder%22+OR+%22moringa+powder%22+OR+%22turmeric+powder%22+OR+%22beetroot+powder%22+OR+%22ginger+powder%22+OR+%22garlic+powder%22+OR+%22ashwagandha%22+OR+%22shatawari%22%29+AND+%28%22export+tender%22+OR+%22APEDA+buyer+inquiry%22+OR+%22importer+requirement%22%29+2026&filters=ex1%3A%22ez1%22 200
-2026-12-29 09:59:38,034 - INFO - Tavily Search: '(site:economictimes.indiatimes.com OR site:business-standard.com OR site:thehindubusinessline.com OR site:livemint.com OR site:financialexpress.com) AND ("spices" OR "dehydrated" OR "banana powder" OR "moringa" OR "turmeric" OR "food processing" OR "PMFME" OR "FSSAI" OR "DGFT") 2026-12-29'
-2026-12-29 09:59:38,137 - ERROR - Tavily search failed for '(site:economictimes.indiatimes.com OR site:business-standard.com OR site:thehindubusinessline.com OR site:livemint.com OR site:financialexpress.com) AND ("spices" OR "dehydrated" OR "banana powder" OR "moringa" OR "turmeric" OR "food processing" OR "PMFME" OR "FSSAI" OR "DGFT") 2026-12-29': 432 Client Error:  for url: https://api.tavily.com/search. Falling back to DuckDuckGo.
-2026-12-29 09:59:38,137 - INFO - DuckDuckGo Search: '(site:economictimes.indiatimes.com OR site:business-standard.com OR site:thehindubusinessline.com OR site:livemint.com OR site:financialexpress.com) AND ("spices" OR "dehydrated" OR "banana powder" OR "moringa" OR "turmeric" OR "food processing" OR "PMFME" OR "FSSAI" OR "DGFT") 2026-12-29'
-2026-12-29 09:59:38,229 - INFO - response: https://www.bing.com/search?q=%28site%3Aeconomictimes.indiatimes.com+OR+site%3Abusiness-standard.com+OR+site%3Athehindubusinessline.com+OR+site%3Alivemint.com+OR+site%3Afinancialexpress.com%29+AND+%28%22spices%22+OR+%22dehydrated%22+OR+%22banana+powder%22+OR+%22moringa%22+OR+%22turmeric%22+OR+%22food+processing%22+OR+%22PMFME%22+OR+%22FSSAI%22+OR+%22DGFT%22%29+2026-12-29&filters=ex1%3A%22ez1%22 200
-2026-12-29 09:59:39,281 - INFO - Tavily Search: '(site:economictimes.indiatimes.com OR site:business-standard.com OR site:thehindubusinessline.com) AND ("agri export" OR "commodity prices" OR "mandi price" OR "container freight" OR "exim") 2026-12-29'
-2026-12-29 09:59:39,382 - ERROR - Tavily search failed for '(site:economictimes.indiatimes.com OR site:business-standard.com OR site:thehindubusinessline.com) AND ("agri export" OR "commodity prices" OR "mandi price" OR "container freight" OR "exim") 2026-12-29': 432 Client Error:  for url: https://api.tavily.com/search. Falling back to DuckDuckGo.
-2026-12-29 09:59:39,382 - INFO - DuckDuckGo Search: '(site:economictimes.indiatimes.com OR site:business-standard.com OR site:thehindubusinessline.com) AND ("agri export" OR "commodity prices" OR "mandi price" OR "container freight" OR "exim") 2026-12-29'
-2026-12-29 09:59:39,471 - INFO - response: https://www.bing.com/search?q=%28site%3Aeconomictimes.indiatimes.com+OR+site%3Abusiness-standard.com+OR+site%3Athehindubusinessline.com%29+AND+%28%22agri+export%22+OR+%22commodity+prices%22+OR+%22mandi+price%22+OR+%22container+freight%22+OR+%22exim%22%29+2026-12-29&filters=ex1%3A%22ez1%22 200
-2026-12-29 09:59:40,505 - INFO - Tavily Search: '("AI tool Indian exporter" OR "AI market research tool export" OR "AI buyer discovery" OR "AI production planning" OR "AI lab management" OR "AI factory compliance") 2026'
-2026-12-29 09:59:40,603 - ERROR - Tavily search failed for '("AI tool Indian exporter" OR "AI market research tool export" OR "AI buyer discovery" OR "AI production planning" OR "AI lab management" OR "AI factory compliance") 2026': 432 Client Error:  for url: https://api.tavily.com/search. Falling back to DuckDuckGo.
-2026-12-29 09:59:40,603 - INFO - DuckDuckGo Search: '("AI tool Indian exporter" OR "AI market research tool export" OR "AI buyer discovery" OR "AI production planning" OR "AI lab management" OR "AI factory compliance") 2026'
-2026-12-29 09:59:40,690 - INFO - response: https://www.bing.com/search?q=%28%22AI+tool+Indian+exporter%22+OR+%22AI+market+research+tool+export%22+OR+%22AI+buyer+discovery%22+OR+%22AI+production+planning%22+OR+%22AI+lab+management%22+OR+%22AI+factory+compliance%22%29+2026&filters=ex1%3A%22ez1%22 200
-2026-12-29 09:59:41,759 - INFO - Retrieved & cleaned 40064 chars of broad web search results.
-2026-12-29 09:59:41,760 - INFO - Fetching real-time verified exchange rates from open.er-api.com...
-2026-12-29 09:59:42,180 - INFO - Verified exchange rates - USD/INR: 93.5254, EUR/INR: 99.8736
-2026-12-29 09:59:42,180 - INFO - [Step 4/5] Synthesizing Intelligence with Gemini API...
-2026-12-29 09:59:42,181 - INFO - Attempting daily digest compilation using OpenAI (gpt-4o-mini)...
-2026-12-29 09:59:43,137 - WARNING - OpenAI API call failed: 429 Client Error: Too Many Requests for url: https://api.openai.com/v1/chat/completions. Falling back to Google Gemini...
-2026-12-29 09:59:43,137 - INFO - Attempting daily digest compilation using Google Gemini (gemini-3.6-flash) (Attempt 1/3)...
-2026-12-29 10:00:00,913 - WARNING - Gemini API rate limited (429) on attempt 1: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. 
-* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 250000, model: gemini-3.6-flash, description: Generate content input tokens per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.
-Please retry in 59.103222563s. [links {
-  description: "Learn more about Gemini API quotas"
-  url: "https://aistudio.google.com/docs/rate-limits"
-}
-, violations {
-  description: "Generate content input tokens per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits."
-  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_input_token_count"
-  quota_id: "GenerateContentInputTokensPerModelPerMinute-FreeTier"
-  quota_dimensions {
-    key: "model"
-    value: "gemini-3.6-flash"
-  }
-  quota_dimensions {
-    key: "location"
-    value: "global"
-  }
-  quota_value: 250000
-}
-, retry_delay {
-  seconds: 59
-}
-]
-2026-12-29 10:00:00,913 - INFO - Waiting 65 seconds before retrying with next model...
-2026-12-29 10:01:05,913 - INFO - Attempting daily digest compilation using Google Gemini (gemini-3.5-flash) (Attempt 2/3)...
-2026-12-29 10:04:05,259 - ERROR - Gemini API call failed on attempt 2 with gemini-3.5-flash: 504 Deadline expired before operation could complete.
-2026-12-29 10:04:05,262 - ERROR - Traceback (most recent call last):
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/google/api_core/grpc_helpers.py", line 55, in error_remapped_callable
-    return callable_(*args, **kwargs)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/grpc/_interceptor.py", line 276, in __call__
-    response, ignored_call = self._with_call(
-                             ^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/grpc/_interceptor.py", line 331, in _with_call
-    return call.result(), call
-           ^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/grpc/_channel.py", line 447, in result
-    raise self
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/grpc/_interceptor.py", line 314, in continuation
-    response, call = self._thunk(new_method).with_call(
-                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/grpc/_channel.py", line 1182, in with_call
-    return _end_unary_response_blocking(state, call, True, None)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/grpc/_channel.py", line 999, in _end_unary_response_blocking
-    raise _InactiveRpcError(state)  # pytype: disable=not-instantiable
-    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-grpc._channel._InactiveRpcError: <_InactiveRpcError of RPC that terminated with:
-	status = StatusCode.DEADLINE_EXCEEDED
-	details = "Deadline expired before operation could complete."
-	debug_error_string = "DEADLINE_EXCEEDED:Deadline expired before operation could complete."
->
-
-The above exception was the direct cause of the following exception:
-
-Traceback (most recent call last):
-  File "/home/runner/work/businessmonitor/businessmonitor/run_digest.py", line 751, in generate_digest_ai
-    response = model.generate_content(
-               ^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/google/generativeai/generative_models.py", line 331, in generate_content
-    response = self._client.generate_content(
-               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/generative_service/client.py", line 835, in generate_content
-    response = rpc(
-               ^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/google/api_core/gapic_v1/method.py", line 128, in __call__
-    return wrapped_func(*args, **kwargs)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/google/api_core/retry/retry_unary.py", line 295, in retry_wrapped_func
-    return retry_target(
-           ^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/google/api_core/retry/retry_unary.py", line 157, in retry_target
-    next_sleep = _retry_error_helper(
-                 ^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/google/api_core/retry/retry_base.py", line 215, in _retry_error_helper
-    raise final_exc from source_exc
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/google/api_core/retry/retry_unary.py", line 148, in retry_target
-    result = target()
-             ^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/google/api_core/timeout.py", line 130, in func_with_timeout
-    return func(*args, **kwargs)
-           ^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/google/api_core/grpc_helpers.py", line 57, in error_remapped_callable
-    raise exceptions.from_grpc_error(exc) from exc
-google.api_core.exceptions.DeadlineExceeded: 504 Deadline expired before operation could complete.
-
-2026-12-29 10:04:05,262 - INFO - Waiting 10 seconds before retrying with next model...
-2026-12-29 10:04:15,262 - INFO - Attempting daily digest compilation using Google Gemini (gemini-2.5-flash) (Attempt 3/3)...
-2026-12-29 10:04:20,897 - INFO - Gemini compilation successful!
-2026-12-29 10:04:20,898 - INFO - Updated active_events.json with 3 active events.
-2026-12-29 10:04:20,900 - INFO - Updated shown_intel.json. Total shown intel URLs: 766
-2026-12-29 10:04:20,901 - INFO - Saved completed markdown digest to /home/runner/work/businessmonitor/businessmonitor/data/2026-12-29/digest.md
-2026-12-29 10:04:20,901 - INFO - [Step 5/5] Delivering Digest Briefing Email...
-2026-12-29 10:04:20,901 - INFO - Sending daily intelligence email to yogeshgujar@gmail.com...
-2026-12-29 10:04:21,900 - INFO - Email delivered successfully!
-2026-12-29 10:04:21,900 - INFO - ============================================================
-2026-12-29 10:04:21,900 - INFO - SUPAB EXPORTS - CLOUD DAILY DIGEST PIPELINE COMPLETED
-2026-12-29 10:04:21,900 - INFO - ============================================================
+2026-12-30 09:51:06,552 - INFO - === ENV DIAGNOSTICS ===
+2026-12-30 09:51:06,552 - INFO -   GEMINI_API_KEY: SET (len=39, pattern=AIza...6uL0)
+2026-12-30 09:51:06,552 - INFO -   OPENAI_API_KEY: SET (len=164, pattern=sk-p...rUQA)
+2026-12-30 09:51:06,552 - INFO -   TAVILY_API_KEY: SET (len=58, pattern=tvly...GEB2)
+2026-12-30 09:51:06,552 - INFO -   SMTP_EMAIL: SET (len=21, pattern=yoge....com)
+2026-12-30 09:51:06,552 - INFO -   SMTP_PASSWORD: SET (len=16, pattern=qnul...gqvn)
+2026-12-30 09:51:06,552 - INFO - =======================
+2026-12-30 09:51:06,553 - INFO - ============================================================
+2026-12-30 09:51:06,553 - INFO - SUPAB EXPORTS - CLOUD DAILY DIGEST PIPELINE STARTED
+2026-12-30 09:51:06,553 - INFO - ============================================================
+2026-12-30 09:51:06,553 - INFO - [Step 1/5] Deep Scanning Target Regulatory Sites...
+2026-12-30 09:51:06,553 - INFO - Scanning target URL: https://www.dgft.gov.in/CP/...
+2026-12-30 09:51:07,013 - ERROR - Failed to scan target sub-links for https://www.dgft.gov.in/CP/: 403 Client Error: Forbidden for url: https://www.dgft.gov.in/CP/
+2026-12-30 09:51:07,013 - INFO - Found 1 pages to extract on https://www.dgft.gov.in/CP/
+2026-12-30 09:51:07,013 - INFO - Extracting content from https://www.dgft.gov.in/CP/...
+2026-12-30 09:51:07,117 - ERROR - not a 200 response: 403 for URL https://www.dgft.gov.in/CP/
+2026-12-30 09:51:07,117 - INFO - Scraped & cleaned 0 chars of raw text from regulatory targets.
+2026-12-30 09:51:07,117 - INFO - [Step 2/5] Scanning Leading Business Newspapers (The Economic Times, Business Standard, Hindu BusinessLine, Mint, Financial Express)...
+2026-12-30 09:51:07,144 - INFO - Gathering news from leading Indian business newspapers (Economic Times, Business Standard, Hindu BusinessLine, Mint, Financial Express)...
+2026-12-30 09:51:07,546 - WARNING - Failed to fetch newspaper feed 'Business Standard (Economy & Policy)': HTTP Error 403: Forbidden
+2026-12-30 09:51:07,623 - WARNING - Failed to fetch newspaper feed 'Business Standard (Markets & Commodities)': HTTP Error 403: Forbidden
+2026-12-30 09:51:08,574 - INFO - Retrieved 63 relevant business newspaper stories.
+2026-12-30 09:51:08,575 - INFO - Scraped & cleaned 40064 chars of raw text from business newspapers.
+2026-12-30 09:51:08,575 - INFO - [Step 3/5] Conducting 24-Hour Web Intelligence Searches...
+2026-12-30 09:51:08,575 - INFO - Gathering priority handles updates (Social search)...
+2026-12-30 09:51:08,576 - INFO - Tavily Search: '(site:x.com/dgftindia OR site:x.com/CimGOI OR site:x.com/DoC_GoI) 2026-12-30'
+2026-12-30 09:51:08,730 - ERROR - Tavily search failed for '(site:x.com/dgftindia OR site:x.com/CimGOI OR site:x.com/DoC_GoI) 2026-12-30': 432 Client Error:  for url: https://api.tavily.com/search. Falling back to DuckDuckGo.
+2026-12-30 09:51:08,730 - INFO - DuckDuckGo Search: '(site:x.com/dgftindia OR site:x.com/CimGOI OR site:x.com/DoC_GoI) 2026-12-30'
+2026-12-30 09:51:08,916 - INFO - response: https://www.bing.com/search?q=%28site%3Ax.com%2Fdgftindia+OR+site%3Ax.com%2FCimGOI+OR+site%3Ax.com%2FDoC_GoI%29+2026-12-30&filters=ex1%3A%22ez1%22 200
+2026-12-30 09:51:09,976 - INFO - Tavily Search: '(site:x.com/FieoHq OR site:x.com/PiyushGoyal OR site:x.com/APEDADOC) 2026-12-30'
+2026-12-30 09:51:10,066 - ERROR - Tavily search failed for '(site:x.com/FieoHq OR site:x.com/PiyushGoyal OR site:x.com/APEDADOC) 2026-12-30': 432 Client Error:  for url: https://api.tavily.com/search. Falling back to DuckDuckGo.
+2026-12-30 09:51:10,066 - INFO - DuckDuckGo Search: '(site:x.com/FieoHq OR site:x.com/PiyushGoyal OR site:x.com/APEDADOC) 2026-12-30'
+2026-12-30 09:51:10,134 - INFO - response: https://www.bing.com/search?q=%28site%3Ax.com%2FFieoHq+OR+site%3Ax.com%2FPiyushGoyal+OR+site%3Ax.com%2FAPEDADOC%29+2026-12-30&filters=ex1%3A%22ez1%22 200
+2026-12-30 09:51:11,211 - INFO - Tavily Search: '(site:x.com/AgriGoI OR site:x.com/theresanaiforit OR site:x.com/minmsme) 2026-12-30'
+2026-12-30 09:51:11,378 - ERROR - Tavily search failed for '(site:x.com/AgriGoI OR site:x.com/theresanaiforit OR site:x.com/minmsme) 2026-12-30': 432 Client Error:  for url: https://api.tavily.com/search. Falling back to DuckDuckGo.
+2026-12-30 09:51:11,378 - INFO - DuckDuckGo Search: '(site:x.com/AgriGoI OR site:x.com/theresanaiforit OR site:x.com/minmsme) 2026-12-30'
+2026-12-30 09:51:11,476 - INFO - response: https://www.bing.com/search?q=%28site%3Ax.com%2FAgriGoI+OR+site%3Ax.com%2Ftheresanaiforit+OR+site%3Ax.com%2Fminmsme%29+2026-12-30&filters=ex1%3A%22ez1%22 200
+2026-12-30 09:51:12,566 - INFO - Tavily Search: '(site:linkedin.com/company "Services Export Promotion Council  India" OR site:linkedin.com/company "Mahratta Chamber of Commerce, Industries and Agriculture, Pune") 2026-12-30'
+2026-12-30 09:51:12,628 - ERROR - Tavily search failed for '(site:linkedin.com/company "Services Export Promotion Council  India" OR site:linkedin.com/company "Mahratta Chamber of Commerce, Industries and Agriculture, Pune") 2026-12-30': 432 Client Error:  for url: https://api.tavily.com/search. Falling back to DuckDuckGo.
+2026-12-30 09:51:12,628 - INFO - DuckDuckGo Search: '(site:linkedin.com/company "Services Export Promotion Council  India" OR site:linkedin.com/company "Mahratta Chamber of Commerce, Industries and Agriculture, Pune") 2026-12-30'
+2026-12-30 09:51:12,694 - INFO - response: https://www.bing.com/search?q=%28site%3Alinkedin.com%2Fcompany+%22Services+Export+Promotion+Council++India%22+OR+site%3Alinkedin.com%2Fcompany+%22Mahratta+Chamber+of+Commerce%2C+Industries+and+Agriculture%2C+Pune%22%29+2026-12-30&filters=ex1%3A%22ez1%22 200
+2026-12-30 09:51:13,767 - INFO - Tavily Search: '(site:linkedin.com/company "Embassy of India, Belgium, Luxembourg & European Union" OR site:linkedin.com/company "World Trade Center Mumbai") 2026-12-30'
+2026-12-30 09:51:13,848 - ERROR - Tavily search failed for '(site:linkedin.com/company "Embassy of India, Belgium, Luxembourg & European Union" OR site:linkedin.com/company "World Trade Center Mumbai") 2026-12-30': 432 Client Error:  for url: https://api.tavily.com/search. Falling back to DuckDuckGo.
+2026-12-30 09:51:13,848 - INFO - DuckDuckGo Search: '(site:linkedin.com/company "Embassy of India, Belgium, Luxembourg & European Union" OR site:linkedin.com/company "World Trade Center Mumbai") 2026-12-30'
+2026-12-30 09:51:13,926 - INFO - response: https://www.bing.com/search?q=%28site%3Alinkedin.com%2Fcompany+%22Embassy+of+India%2C+Belgium%2C+Luxembourg+%26+European+Union%22+OR+site%3Alinkedin.com%2Fcompany+%22World+Trade+Center+Mumbai%22%29+2026-12-30&filters=ex1%3A%22ez1%22 200
+2026-12-30 09:51:14,993 - INFO - Tavily Search: '(site:linkedin.com/company "India SME Forum" OR site:linkedin.com/company/Tradologie OR site:linkedin.com/in/Tradologie) 2026-12-30'
+2026-12-30 09:51:15,078 - ERROR - Tavily search failed for '(site:linkedin.com/company "India SME Forum" OR site:linkedin.com/company/Tradologie OR site:linkedin.com/in/Tradologie) 2026-12-30': 432 Client Error:  for url: https://api.tavily.com/search. Falling back to DuckDuckGo.
+2026-12-30 09:51:15,078 - INFO - DuckDuckGo Search: '(site:linkedin.com/company "India SME Forum" OR site:linkedin.com/company/Tradologie OR site:linkedin.com/in/Tradologie) 2026-12-30'
+2026-12-30 09:51:15,178 - INFO - response: https://www.bing.com/search?q=%28site%3Alinkedin.com%2Fcompany+%22India+SME+Forum%22+OR+site%3Alinkedin.com%2Fcompany%2FTradologie+OR+site%3Alinkedin.com%2Fin%2FTradologie%29+2026-12-30&filters=ex1%3A%22ez1%22 200
+2026-12-30 09:51:16,258 - INFO - Tavily Search: '(site:linkedin.com/company "Trade Promotion Council of India" OR site:linkedin.com/company "AgriGuru Online") 2026-12-30'
+2026-12-30 09:51:16,352 - ERROR - Tavily search failed for '(site:linkedin.com/company "Trade Promotion Council of India" OR site:linkedin.com/company "AgriGuru Online") 2026-12-30': 432 Client Error:  for url: https://api.tavily.com/search. Falling back to DuckDuckGo.
+2026-12-30 09:51:16,353 - INFO - DuckDuckGo Search: '(site:linkedin.com/company "Trade Promotion Council of India" OR site:linkedin.com/company "AgriGuru Online") 2026-12-30'
+2026-12-30 09:51:16,413 - INFO - response: https://www.bing.com/search?q=%28site%3Alinkedin.com%2Fcompany+%22Trade+Promotion+Council+of+India%22+OR+site%3Alinkedin.com%2Fcompany+%22AgriGuru+Online%22%29+2026-12-30&filters=ex1%3A%22ez1%22 200
+2026-12-30 09:51:17,516 - INFO - Tavily Search: '(site:linkedin.com/company/EximIndia OR site:linkedin.com/in/EximIndia OR site:linkedin.com/company "Spices Board India") 2026-12-30'
+2026-12-30 09:51:17,587 - ERROR - Tavily search failed for '(site:linkedin.com/company/EximIndia OR site:linkedin.com/in/EximIndia OR site:linkedin.com/company "Spices Board India") 2026-12-30': 432 Client Error:  for url: https://api.tavily.com/search. Falling back to DuckDuckGo.
+2026-12-30 09:51:17,587 - INFO - DuckDuckGo Search: '(site:linkedin.com/company/EximIndia OR site:linkedin.com/in/EximIndia OR site:linkedin.com/company "Spices Board India") 2026-12-30'
+2026-12-30 09:51:17,670 - INFO - response: https://www.bing.com/search?q=%28site%3Alinkedin.com%2Fcompany%2FEximIndia+OR+site%3Alinkedin.com%2Fin%2FEximIndia+OR+site%3Alinkedin.com%2Fcompany+%22Spices+Board+India%22%29+2026-12-30&filters=ex1%3A%22ez1%22 200
+2026-12-30 09:51:18,739 - INFO - Tavily Search: '(site:linkedin.com/company "Department of Commerce" OR site:linkedin.com/company "India Exim Bank") 2026-12-30'
+2026-12-30 09:51:18,877 - ERROR - Tavily search failed for '(site:linkedin.com/company "Department of Commerce" OR site:linkedin.com/company "India Exim Bank") 2026-12-30': 432 Client Error:  for url: https://api.tavily.com/search. Falling back to DuckDuckGo.
+2026-12-30 09:51:18,877 - INFO - DuckDuckGo Search: '(site:linkedin.com/company "Department of Commerce" OR site:linkedin.com/company "India Exim Bank") 2026-12-30'
+2026-12-30 09:51:18,939 - INFO - response: https://www.bing.com/search?q=%28site%3Alinkedin.com%2Fcompany+%22Department+of+Commerce%22+OR+site%3Alinkedin.com%2Fcompany+%22India+Exim+Bank%22%29+2026-12-30&filters=ex1%3A%22ez1%22 200
+2026-12-30 09:51:20,004 - INFO - Tavily Search: '(site:linkedin.com/company/ministry-of-micro-small-and-medium-enterprises-government-of-india OR site:linkedin.com/in/ministry-of-micro-small-and-medium-enterprises-government-of-india OR site:linkedin.com/company "JNPA- Jawaharlal Nehru Port Authority") 2026-12-30'
+2026-12-30 09:51:20,065 - ERROR - Tavily search failed for '(site:linkedin.com/company/ministry-of-micro-small-and-medium-enterprises-government-of-india OR site:linkedin.com/in/ministry-of-micro-small-and-medium-enterprises-government-of-india OR site:linkedin.com/company "JNPA- Jawaharlal Nehru Port Authority") 2026-12-30': 432 Client Error:  for url: https://api.tavily.com/search. Falling back to DuckDuckGo.
+2026-12-30 09:51:20,065 - INFO - DuckDuckGo Search: '(site:linkedin.com/company/ministry-of-micro-small-and-medium-enterprises-government-of-india OR site:linkedin.com/in/ministry-of-micro-small-and-medium-enterprises-government-of-india OR site:linkedin.com/company "JNPA- Jawaharlal Nehru Port Authority") 2026-12-30'
+2026-12-30 09:51:20,213 - INFO - response: https://www.bing.com/search?q=%28site%3Alinkedin.com%2Fcompany%2Fministry-of-micro-small-and-medium-enterprises-government-of-india+OR+site%3Alinkedin.com%2Fin%2Fministry-of-micro-small-and-medium-enterprises-government-of-india+OR+site%3Alinkedin.com%2Fcompany+%22JNPA-+Jawaharlal+Nehru+Port+Authority%22%29+2026-12-30&filters=ex1%3A%22ez1%22 200
+2026-12-30 09:51:21,228 - INFO - Tavily Search: '(site:linkedin.com/company "Maritime Analytica" OR site:linkedin.com/company "Container News") 2026-12-30'
+2026-12-30 09:51:21,290 - ERROR - Tavily search failed for '(site:linkedin.com/company "Maritime Analytica" OR site:linkedin.com/company "Container News") 2026-12-30': 432 Client Error:  for url: https://api.tavily.com/search. Falling back to DuckDuckGo.
+2026-12-30 09:51:21,290 - INFO - DuckDuckGo Search: '(site:linkedin.com/company "Maritime Analytica" OR site:linkedin.com/company "Container News") 2026-12-30'
+2026-12-30 09:51:21,359 - INFO - response: https://www.bing.com/search?q=%28site%3Alinkedin.com%2Fcompany+%22Maritime+Analytica%22+OR+site%3Alinkedin.com%2Fcompany+%22Container+News%22%29+2026-12-30&filters=ex1%3A%22ez1%22 200
+2026-12-30 09:51:22,435 - INFO - Tavily Search: '(site:linkedin.com/company "Export Portal" OR site:linkedin.com/company "Ministry of Food Processing Industries") 2026-12-30'
+2026-12-30 09:51:22,496 - ERROR - Tavily search failed for '(site:linkedin.com/company "Export Portal" OR site:linkedin.com/company "Ministry of Food Processing Industries") 2026-12-30': 432 Client Error:  for url: https://api.tavily.com/search. Falling back to DuckDuckGo.
+2026-12-30 09:51:22,496 - INFO - DuckDuckGo Search: '(site:linkedin.com/company "Export Portal" OR site:linkedin.com/company "Ministry of Food Processing Industries") 2026-12-30'
+2026-12-30 09:51:22,561 - INFO - response: https://www.bing.com/search?q=%28site%3Alinkedin.com%2Fcompany+%22Export+Portal%22+OR+site%3Alinkedin.com%2Fcompany+%22Ministry+of+Food+Processing+Industries%22%29+2026-12-30&filters=ex1%3A%22ez1%22 200
+2026-12-30 09:51:23,627 - INFO - Tavily Search: '(site:linkedin.com/company "Indian Chamber of Food and Agriculture" OR site:linkedin.com/company "NABARD - National Bank for Agriculture and Rural Development") 2026-12-30'
+2026-12-30 09:51:23,723 - ERROR - Tavily search failed for '(site:linkedin.com/company "Indian Chamber of Food and Agriculture" OR site:linkedin.com/company "NABARD - National Bank for Agriculture and Rural Development") 2026-12-30': 432 Client Error:  for url: https://api.tavily.com/search. Falling back to DuckDuckGo.
+2026-12-30 09:51:23,723 - INFO - DuckDuckGo Search: '(site:linkedin.com/company "Indian Chamber of Food and Agriculture" OR site:linkedin.com/company "NABARD - National Bank for Agriculture and Rural Development") 2026-12-30'
+2026-12-30 09:51:23,789 - INFO - response: https://www.bing.com/search?q=%28site%3Alinkedin.com%2Fcompany+%22Indian+Chamber+of+Food+and+Agriculture%22+OR+site%3Alinkedin.com%2Fcompany+%22NABARD+-+National+Bank+for+Agriculture+and+Rural+Development%22%29+2026-12-30&filters=ex1%3A%22ez1%22 200
+2026-12-30 09:51:24,867 - INFO - Tavily Search: '(site:linkedin.com/company "Ministry of Agriculture & Farmers Welfare, Government of India" OR site:linkedin.com/company "FEDERATION OF INDIAN EXPORT ORGANISATIONS") 2026-12-30'
+2026-12-30 09:51:24,939 - ERROR - Tavily search failed for '(site:linkedin.com/company "Ministry of Agriculture & Farmers Welfare, Government of India" OR site:linkedin.com/company "FEDERATION OF INDIAN EXPORT ORGANISATIONS") 2026-12-30': 432 Client Error:  for url: https://api.tavily.com/search. Falling back to DuckDuckGo.
+2026-12-30 09:51:24,939 - INFO - DuckDuckGo Search: '(site:linkedin.com/company "Ministry of Agriculture & Farmers Welfare, Government of India" OR site:linkedin.com/company "FEDERATION OF INDIAN EXPORT ORGANISATIONS") 2026-12-30'
+2026-12-30 09:51:25,102 - INFO - response: https://www.bing.com/search?q=%28site%3Alinkedin.com%2Fcompany+%22Ministry+of+Agriculture+%26+Farmers+Welfare%2C+Government+of+India%22+OR+site%3Alinkedin.com%2Fcompany+%22FEDERATION+OF+INDIAN+EXPORT+ORGANISATIONS%22%29+2026-12-30&filters=ex1%3A%22ez1%22 200
+2026-12-30 09:51:26,184 - INFO - Tavily Search: '(site:linkedin.com/company "The Agricultural and Processed Food Products Export Development Authority" OR site:linkedin.com/company "Indian Spices Exporters Association") 2026-12-30'
+2026-12-30 09:51:26,288 - ERROR - Tavily search failed for '(site:linkedin.com/company "The Agricultural and Processed Food Products Export Development Authority" OR site:linkedin.com/company "Indian Spices Exporters Association") 2026-12-30': 432 Client Error:  for url: https://api.tavily.com/search. Falling back to DuckDuckGo.
+2026-12-30 09:51:26,288 - INFO - DuckDuckGo Search: '(site:linkedin.com/company "The Agricultural and Processed Food Products Export Development Authority" OR site:linkedin.com/company "Indian Spices Exporters Association") 2026-12-30'
+2026-12-30 09:51:26,351 - INFO - response: https://www.bing.com/search?q=%28site%3Alinkedin.com%2Fcompany+%22The+Agricultural+and+Processed+Food+Products+Export+Development+Authority%22+OR+site%3Alinkedin.com%2Fcompany+%22Indian+Spices+Exporters+Association%22%29+2026-12-30&filters=ex1%3A%22ez1%22 200
+2026-12-30 09:51:27,420 - INFO - Tavily Search: '(site:linkedin.com/company "National Commodity & Derivatives Exchange Portfolio" OR site:linkedin.com/company "All India Food Processors' Association") 2026-12-30'
+2026-12-30 09:51:27,501 - ERROR - Tavily search failed for '(site:linkedin.com/company "National Commodity & Derivatives Exchange Portfolio" OR site:linkedin.com/company "All India Food Processors' Association") 2026-12-30': 432 Client Error:  for url: https://api.tavily.com/search. Falling back to DuckDuckGo.
+2026-12-30 09:51:27,501 - INFO - DuckDuckGo Search: '(site:linkedin.com/company "National Commodity & Derivatives Exchange Portfolio" OR site:linkedin.com/company "All India Food Processors' Association") 2026-12-30'
+2026-12-30 09:51:27,580 - INFO - response: https://www.bing.com/search?q=%28site%3Alinkedin.com%2Fcompany+%22National+Commodity+%26+Derivatives+Exchange+Portfolio%22+OR+site%3Alinkedin.com%2Fcompany+%22All+India+Food+Processors%27+Association%22%29+2026-12-30&filters=ex1%3A%22ez1%22 200
+2026-12-30 09:51:28,647 - INFO - Tavily Search: '(site:linkedin.com/company/horti-goi OR site:linkedin.com/in/horti-goi) 2026-12-30'
+2026-12-30 09:51:28,706 - ERROR - Tavily search failed for '(site:linkedin.com/company/horti-goi OR site:linkedin.com/in/horti-goi) 2026-12-30': 432 Client Error:  for url: https://api.tavily.com/search. Falling back to DuckDuckGo.
+2026-12-30 09:51:28,707 - INFO - DuckDuckGo Search: '(site:linkedin.com/company/horti-goi OR site:linkedin.com/in/horti-goi) 2026-12-30'
+2026-12-30 09:51:28,782 - INFO - response: https://www.bing.com/search?q=%28site%3Alinkedin.com%2Fcompany%2Fhorti-goi+OR+site%3Alinkedin.com%2Fin%2Fhorti-goi%29+2026-12-30&filters=ex1%3A%22ez1%22 200
+2026-12-30 09:51:29,839 - INFO - Tavily Search: '(site:instagram.com/indianmerchantchamber OR site:instagram.com/mvirdc_wtcmumbaiindia) 2026-12-30'
+2026-12-30 09:51:29,892 - ERROR - Tavily search failed for '(site:instagram.com/indianmerchantchamber OR site:instagram.com/mvirdc_wtcmumbaiindia) 2026-12-30': 432 Client Error:  for url: https://api.tavily.com/search. Falling back to DuckDuckGo.
+2026-12-30 09:51:29,892 - INFO - DuckDuckGo Search: '(site:instagram.com/indianmerchantchamber OR site:instagram.com/mvirdc_wtcmumbaiindia) 2026-12-30'
+2026-12-30 09:51:29,960 - INFO - response: https://www.bing.com/search?q=%28site%3Ainstagram.com%2Findianmerchantchamber+OR+site%3Ainstagram.com%2Fmvirdc_wtcmumbaiindia%29+2026-12-30&filters=ex1%3A%22ez1%22 200
+2026-12-30 09:51:31,017 - INFO - Tavily Search: '(site:instagram.com/tradologieworld OR site:instagram.com/indonesiainmumbai) 2026-12-30'
+2026-12-30 09:51:31,068 - ERROR - Tavily search failed for '(site:instagram.com/tradologieworld OR site:instagram.com/indonesiainmumbai) 2026-12-30': 432 Client Error:  for url: https://api.tavily.com/search. Falling back to DuckDuckGo.
+2026-12-30 09:51:31,068 - INFO - DuckDuckGo Search: '(site:instagram.com/tradologieworld OR site:instagram.com/indonesiainmumbai) 2026-12-30'
+2026-12-30 09:51:31,133 - INFO - response: https://www.bing.com/search?q=%28site%3Ainstagram.com%2Ftradologieworld+OR+site%3Ainstagram.com%2Findonesiainmumbai%29+2026-12-30&filters=ex1%3A%22ez1%22 200
+2026-12-30 09:51:32,185 - INFO - Tavily Search: '(site:instagram.com/turmericboard) 2026-12-30'
+2026-12-30 09:51:32,254 - ERROR - Tavily search failed for '(site:instagram.com/turmericboard) 2026-12-30': 432 Client Error:  for url: https://api.tavily.com/search. Falling back to DuckDuckGo.
+2026-12-30 09:51:32,254 - INFO - DuckDuckGo Search: '(site:instagram.com/turmericboard) 2026-12-30'
+2026-12-30 09:51:32,322 - INFO - response: https://www.bing.com/search?q=%28site%3Ainstagram.com%2Fturmericboard%29+2026-12-30&filters=ex1%3A%22ez1%22 200
+2026-12-30 09:51:33,381 - INFO - Gathering broad market intelligence...
+2026-12-30 09:51:33,381 - INFO - Tavily Search: '"USD/INR" "EUR/INR" exchange rate'
+2026-12-30 09:51:33,531 - ERROR - Tavily search failed for '"USD/INR" "EUR/INR" exchange rate': 432 Client Error:  for url: https://api.tavily.com/search. Falling back to DuckDuckGo.
+2026-12-30 09:51:33,532 - INFO - DuckDuckGo Search: '"USD/INR" "EUR/INR" exchange rate'
+2026-12-30 09:51:33,615 - INFO - response: https://www.bing.com/search?q=%22USD%2FINR%22+%22EUR%2FINR%22+exchange+rate&filters=ex1%3A%22ez1%22 200
+2026-12-30 09:51:34,655 - INFO - Tavily Search: '("banana price" OR "banana mandi") AND (Jalgaon OR Maharashtra) 2026-12-30'
+2026-12-30 09:51:34,720 - ERROR - Tavily search failed for '("banana price" OR "banana mandi") AND (Jalgaon OR Maharashtra) 2026-12-30': 432 Client Error:  for url: https://api.tavily.com/search. Falling back to DuckDuckGo.
+2026-12-30 09:51:34,721 - INFO - DuckDuckGo Search: '("banana price" OR "banana mandi") AND (Jalgaon OR Maharashtra) 2026-12-30'
+2026-12-30 09:51:34,799 - INFO - response: https://www.bing.com/search?q=%28%22banana+price%22+OR+%22banana+mandi%22%29+AND+%28Jalgaon+OR+Maharashtra%29+2026-12-30&filters=ex1%3A%22ez1%22 200
+2026-12-30 09:51:35,839 - INFO - Tavily Search: '("turmeric price" OR "turmeric mandi") AND (Sangli OR Jalgaon OR Maharashtra) 2026-12-30'
+2026-12-30 09:51:35,900 - ERROR - Tavily search failed for '("turmeric price" OR "turmeric mandi") AND (Sangli OR Jalgaon OR Maharashtra) 2026-12-30': 432 Client Error:  for url: https://api.tavily.com/search. Falling back to DuckDuckGo.
+2026-12-30 09:51:35,900 - INFO - DuckDuckGo Search: '("turmeric price" OR "turmeric mandi") AND (Sangli OR Jalgaon OR Maharashtra) 2026-12-30'
+2026-12-30 09:51:35,964 - INFO - response: https://www.bing.com/search?q=%28%22turmeric+price%22+OR+%22turmeric+mandi%22%29+AND+%28Sangli+OR+Jalgaon+OR+Maharashtra%29+2026-12-30&filters=ex1%3A%22ez1%22 200
+2026-12-30 09:51:37,023 - INFO - Tavily Search: '("ginger price" OR "garlic price" OR "beetroot price" OR "moringa price") AND (mandi OR Maharashtra) 2026-12-30'
+2026-12-30 09:51:37,098 - ERROR - Tavily search failed for '("ginger price" OR "garlic price" OR "beetroot price" OR "moringa price") AND (mandi OR Maharashtra) 2026-12-30': 432 Client Error:  for url: https://api.tavily.com/search. Falling back to DuckDuckGo.
+2026-12-30 09:51:37,098 - INFO - DuckDuckGo Search: '("ginger price" OR "garlic price" OR "beetroot price" OR "moringa price") AND (mandi OR Maharashtra) 2026-12-30'
+2026-12-30 09:51:37,191 - INFO - response: https://www.bing.com/search?q=%28%22ginger+price%22+OR+%22garlic+price%22+OR+%22beetroot+price%22+OR+%22moringa+price%22%29+AND+%28mandi+OR+Maharashtra%29+2026-12-30&filters=ex1%3A%22ez1%22 200
+2026-12-30 09:51:38,277 - INFO - Tavily Search: '("India export policy" OR "DGFT notification" OR "APEDA" OR "customs compliance" OR "FDA import alert" OR "EU RASFF") AND ("dehydrated" OR "spices" OR "agricultural" OR "food") 2026-12-30'
+2026-12-30 09:51:38,350 - ERROR - Tavily search failed for '("India export policy" OR "DGFT notification" OR "APEDA" OR "customs compliance" OR "FDA import alert" OR "EU RASFF") AND ("dehydrated" OR "spices" OR "agricultural" OR "food") 2026-12-30': 432 Client Error:  for url: https://api.tavily.com/search. Falling back to DuckDuckGo.
+2026-12-30 09:51:38,350 - INFO - DuckDuckGo Search: '("India export policy" OR "DGFT notification" OR "APEDA" OR "customs compliance" OR "FDA import alert" OR "EU RASFF") AND ("dehydrated" OR "spices" OR "agricultural" OR "food") 2026-12-30'
+2026-12-30 09:51:38,457 - INFO - response: https://www.bing.com/search?q=%28%22India+export+policy%22+OR+%22DGFT+notification%22+OR+%22APEDA%22+OR+%22customs+compliance%22+OR+%22FDA+import+alert%22+OR+%22EU+RASFF%22%29+AND+%28%22dehydrated%22+OR+%22spices%22+OR+%22agricultural%22+OR+%22food%22%29+2026-12-30&filters=ex1%3A%22ez1%22 200
+2026-12-30 09:51:39,504 - INFO - Tavily Search: '("FSSAI manufacturing" OR "FSSAI label" OR "ISO 22000" OR "GMP compliance" OR "Factories Act" OR "pollution compliance") AND "food processing" 2026-12-30'
+2026-12-30 09:51:39,562 - ERROR - Tavily search failed for '("FSSAI manufacturing" OR "FSSAI label" OR "ISO 22000" OR "GMP compliance" OR "Factories Act" OR "pollution compliance") AND "food processing" 2026-12-30': 432 Client Error:  for url: https://api.tavily.com/search. Falling back to DuckDuckGo.
+2026-12-30 09:51:39,562 - INFO - DuckDuckGo Search: '("FSSAI manufacturing" OR "FSSAI label" OR "ISO 22000" OR "GMP compliance" OR "Factories Act" OR "pollution compliance") AND "food processing" 2026-12-30'
+2026-12-30 09:51:39,628 - INFO - response: https://www.bing.com/search?q=%28%22FSSAI+manufacturing%22+OR+%22FSSAI+label%22+OR+%22ISO+22000%22+OR+%22GMP+compliance%22+OR+%22Factories+Act%22+OR+%22pollution+compliance%22%29+AND+%22food+processing%22+2026-12-30&filters=ex1%3A%22ez1%22 200
+2026-12-30 09:51:40,684 - INFO - Tavily Search: '("PMFME scheme" OR "PLI food processing" OR "CFTRI technology" OR "Maharashtra agri processing" OR "CFTRI training") 2026'
+2026-12-30 09:51:40,752 - ERROR - Tavily search failed for '("PMFME scheme" OR "PLI food processing" OR "CFTRI technology" OR "Maharashtra agri processing" OR "CFTRI training") 2026': 432 Client Error:  for url: https://api.tavily.com/search. Falling back to DuckDuckGo.
+2026-12-30 09:51:40,752 - INFO - DuckDuckGo Search: '("PMFME scheme" OR "PLI food processing" OR "CFTRI technology" OR "Maharashtra agri processing" OR "CFTRI training") 2026'
+2026-12-30 09:51:40,816 - INFO - response: https://www.bing.com/search?q=%28%22PMFME+scheme%22+OR+%22PLI+food+processing%22+OR+%22CFTRI+technology%22+OR+%22Maharashtra+agri+processing%22+OR+%22CFTRI+training%22%29+2026&filters=ex1%3A%22ez1%22 200
+2026-12-30 09:51:42,402 - INFO - Tavily Search: '("banana powder" OR "moringa powder" OR "turmeric powder" OR "beetroot powder" OR "ginger powder" OR "garlic powder" OR "ashwagandha" OR "shatawari") AND ("RFQ" OR "buyer requirement" OR "looking for bulk supplier" OR "raw material buyer" OR site:indiamart.com OR site:tradeindia.com) 2026'
+2026-12-30 09:51:42,473 - ERROR - Tavily search failed for '("banana powder" OR "moringa powder" OR "turmeric powder" OR "beetroot powder" OR "ginger powder" OR "garlic powder" OR "ashwagandha" OR "shatawari") AND ("RFQ" OR "buyer requirement" OR "looking for bulk supplier" OR "raw material buyer" OR site:indiamart.com OR site:tradeindia.com) 2026': 432 Client Error:  for url: https://api.tavily.com/search. Falling back to DuckDuckGo.
+2026-12-30 09:51:42,473 - INFO - DuckDuckGo Search: '("banana powder" OR "moringa powder" OR "turmeric powder" OR "beetroot powder" OR "ginger powder" OR "garlic powder" OR "ashwagandha" OR "shatawari") AND ("RFQ" OR "buyer requirement" OR "looking for bulk supplier" OR "raw material buyer" OR site:indiamart.com OR site:tradeindia.com) 2026'
+2026-12-30 09:51:42,548 - INFO - response: https://www.bing.com/search?q=%28%22banana+powder%22+OR+%22moringa+powder%22+OR+%22turmeric+powder%22+OR+%22beetroot+powder%22+OR+%22ginger+powder%22+OR+%22garlic+powder%22+OR+%22ashwagandha%22+OR+%22shatawari%22%29+AND+%28%22RFQ%22+OR+%22buyer+requirement%22+OR+%22looking+for+bulk+supplier%22+OR+%22raw+material+buyer%22+OR+site%3Aindiamart.com+OR+site%3Atradeindia.com%29+2026&filters=ex1%3A%22ez1%22 200
+2026-12-30 09:51:43,613 - INFO - Tavily Search: '("GeM tender" OR "government tender" OR "defence dehydrated" OR "ICDS nutrition" OR "anganwadi food") AND ("dehydrated vegetable" OR "dehydrated fruit" OR "vegetable powder" OR "food powder") 2026'
+2026-12-30 09:51:43,698 - ERROR - Tavily search failed for '("GeM tender" OR "government tender" OR "defence dehydrated" OR "ICDS nutrition" OR "anganwadi food") AND ("dehydrated vegetable" OR "dehydrated fruit" OR "vegetable powder" OR "food powder") 2026': 432 Client Error:  for url: https://api.tavily.com/search. Falling back to DuckDuckGo.
+2026-12-30 09:51:43,699 - INFO - DuckDuckGo Search: '("GeM tender" OR "government tender" OR "defence dehydrated" OR "ICDS nutrition" OR "anganwadi food") AND ("dehydrated vegetable" OR "dehydrated fruit" OR "vegetable powder" OR "food powder") 2026'
+2026-12-30 09:51:43,767 - INFO - response: https://www.bing.com/search?q=%28%22GeM+tender%22+OR+%22government+tender%22+OR+%22defence+dehydrated%22+OR+%22ICDS+nutrition%22+OR+%22anganwadi+food%22%29+AND+%28%22dehydrated+vegetable%22+OR+%22dehydrated+fruit%22+OR+%22vegetable+powder%22+OR+%22food+powder%22%29+2026&filters=ex1%3A%22ez1%22 200
+2026-12-30 09:51:44,837 - INFO - Tavily Search: '("new product launch" OR "capacity expansion") AND (confectionery OR bakery OR nutraceutical OR "spice blending" OR "ice cream" OR "health food") AND (India OR Maharashtra OR Gujarat OR Karnataka) 2026'
+2026-12-30 09:51:44,921 - ERROR - Tavily search failed for '("new product launch" OR "capacity expansion") AND (confectionery OR bakery OR nutraceutical OR "spice blending" OR "ice cream" OR "health food") AND (India OR Maharashtra OR Gujarat OR Karnataka) 2026': 432 Client Error:  for url: https://api.tavily.com/search. Falling back to DuckDuckGo.
+2026-12-30 09:51:44,921 - INFO - DuckDuckGo Search: '("new product launch" OR "capacity expansion") AND (confectionery OR bakery OR nutraceutical OR "spice blending" OR "ice cream" OR "health food") AND (India OR Maharashtra OR Gujarat OR Karnataka) 2026'
+2026-12-30 09:51:44,992 - INFO - response: https://www.bing.com/search?q=%28%22new+product+launch%22+OR+%22capacity+expansion%22%29+AND+%28confectionery+OR+bakery+OR+nutraceutical+OR+%22spice+blending%22+OR+%22ice+cream%22+OR+%22health+food%22%29+AND+%28India+OR+Maharashtra+OR+Gujarat+OR+Karnataka%29+2026&filters=ex1%3A%22ez1%22 200
+2026-12-30 09:51:46,043 - INFO - Tavily Search: '("Rajlaxmi Agro Farm" OR "Mevive International" OR "VKL Seasoning" OR "food dehydration unit Jalgaon" OR "dehydrated manufacturer Maharashtra") 2026'
+2026-12-30 09:51:46,106 - ERROR - Tavily search failed for '("Rajlaxmi Agro Farm" OR "Mevive International" OR "VKL Seasoning" OR "food dehydration unit Jalgaon" OR "dehydrated manufacturer Maharashtra") 2026': 432 Client Error:  for url: https://api.tavily.com/search. Falling back to DuckDuckGo.
+2026-12-30 09:51:46,106 - INFO - DuckDuckGo Search: '("Rajlaxmi Agro Farm" OR "Mevive International" OR "VKL Seasoning" OR "food dehydration unit Jalgaon" OR "dehydrated manufacturer Maharashtra") 2026'
+2026-12-30 09:51:46,202 - INFO - response: https://www.bing.com/search?q=%28%22Rajlaxmi+Agro+Farm%22+OR+%22Mevive+International%22+OR+%22VKL+Seasoning%22+OR+%22food+dehydration+unit+Jalgaon%22+OR+%22dehydrated+manufacturer+Maharashtra%22%29+2026&filters=ex1%3A%22ez1%22 200
+2026-12-30 09:51:47,231 - INFO - Tavily Search: '("heat pump dryer food" OR "dehydration equipment" OR "CFTRI technology transfer" OR "dryer manufacturer") AND "food processing" 2026'
+2026-12-30 09:51:47,346 - ERROR - Tavily search failed for '("heat pump dryer food" OR "dehydration equipment" OR "CFTRI technology transfer" OR "dryer manufacturer") AND "food processing" 2026': 432 Client Error:  for url: https://api.tavily.com/search. Falling back to DuckDuckGo.
+2026-12-30 09:51:47,346 - INFO - DuckDuckGo Search: '("heat pump dryer food" OR "dehydration equipment" OR "CFTRI technology transfer" OR "dryer manufacturer") AND "food processing" 2026'
+2026-12-30 09:51:47,433 - INFO - response: https://www.bing.com/search?q=%28%22heat+pump+dryer+food%22+OR+%22dehydration+equipment%22+OR+%22CFTRI+technology+transfer%22+OR+%22dryer+manufacturer%22%29+AND+%22food+processing%22+2026&filters=ex1%3A%22ez1%22 200
+2026-12-30 09:51:48,522 - INFO - Tavily Search: '("Agroworld Expo Jalgaon" OR "AAHAR" OR "BioFach India" OR "food safety training" OR "reverse buyer seller meet") AND (food OR agri OR Maharashtra OR Mumbai OR Jalgaon OR Pune) 2026'
+2026-12-30 09:51:48,577 - ERROR - Tavily search failed for '("Agroworld Expo Jalgaon" OR "AAHAR" OR "BioFach India" OR "food safety training" OR "reverse buyer seller meet") AND (food OR agri OR Maharashtra OR Mumbai OR Jalgaon OR Pune) 2026': 432 Client Error:  for url: https://api.tavily.com/search. Falling back to DuckDuckGo.
+2026-12-30 09:51:48,577 - INFO - DuckDuckGo Search: '("Agroworld Expo Jalgaon" OR "AAHAR" OR "BioFach India" OR "food safety training" OR "reverse buyer seller meet") AND (food OR agri OR Maharashtra OR Mumbai OR Jalgaon OR Pune) 2026'
+2026-12-30 09:51:48,643 - INFO - response: https://www.bing.com/search?q=%28%22Agroworld+Expo+Jalgaon%22+OR+%22AAHAR%22+OR+%22BioFach+India%22+OR+%22food+safety+training%22+OR+%22reverse+buyer+seller+meet%22%29+AND+%28food+OR+agri+OR+Maharashtra+OR+Mumbai+OR+Jalgaon+OR+Pune%29+2026&filters=ex1%3A%22ez1%22 200
+2026-12-30 09:51:49,719 - INFO - Tavily Search: '("banana powder" OR "moringa powder" OR "turmeric powder" OR "beetroot powder" OR "ginger powder" OR "garlic powder" OR "ashwagandha" OR "shatawari") AND ("export tender" OR "APEDA buyer inquiry" OR "importer requirement") 2026'
+2026-12-30 09:51:49,774 - ERROR - Tavily search failed for '("banana powder" OR "moringa powder" OR "turmeric powder" OR "beetroot powder" OR "ginger powder" OR "garlic powder" OR "ashwagandha" OR "shatawari") AND ("export tender" OR "APEDA buyer inquiry" OR "importer requirement") 2026': 432 Client Error:  for url: https://api.tavily.com/search. Falling back to DuckDuckGo.
+2026-12-30 09:51:49,774 - INFO - DuckDuckGo Search: '("banana powder" OR "moringa powder" OR "turmeric powder" OR "beetroot powder" OR "ginger powder" OR "garlic powder" OR "ashwagandha" OR "shatawari") AND ("export tender" OR "APEDA buyer inquiry" OR "importer requirement") 2026'
+2026-12-30 09:51:49,853 - INFO - response: https://www.bing.com/search?q=%28%22banana+powder%22+OR+%22moringa+powder%22+OR+%22turmeric+powder%22+OR+%22beetroot+powder%22+OR+%22ginger+powder%22+OR+%22garlic+powder%22+OR+%22ashwagandha%22+OR+%22shatawari%22%29+AND+%28%22export+tender%22+OR+%22APEDA+buyer+inquiry%22+OR+%22importer+requirement%22%29+2026&filters=ex1%3A%22ez1%22 200
+2026-12-30 09:51:50,905 - INFO - Tavily Search: '(site:economictimes.indiatimes.com OR site:business-standard.com OR site:thehindubusinessline.com OR site:livemint.com OR site:financialexpress.com) AND ("spices" OR "dehydrated" OR "banana powder" OR "moringa" OR "turmeric" OR "food processing" OR "PMFME" OR "FSSAI" OR "DGFT") 2026-12-30'
+2026-12-30 09:51:50,961 - ERROR - Tavily search failed for '(site:economictimes.indiatimes.com OR site:business-standard.com OR site:thehindubusinessline.com OR site:livemint.com OR site:financialexpress.com) AND ("spices" OR "dehydrated" OR "banana powder" OR "moringa" OR "turmeric" OR "food processing" OR "PMFME" OR "FSSAI" OR "DGFT") 2026-12-30': 432 Client Error:  for url: https://api.tavily.com/search. Falling back to DuckDuckGo.
+2026-12-30 09:51:50,961 - INFO - DuckDuckGo Search: '(site:economictimes.indiatimes.com OR site:business-standard.com OR site:thehindubusinessline.com OR site:livemint.com OR site:financialexpress.com) AND ("spices" OR "dehydrated" OR "banana powder" OR "moringa" OR "turmeric" OR "food processing" OR "PMFME" OR "FSSAI" OR "DGFT") 2026-12-30'
+2026-12-30 09:51:51,035 - INFO - response: https://www.bing.com/search?q=%28site%3Aeconomictimes.indiatimes.com+OR+site%3Abusiness-standard.com+OR+site%3Athehindubusinessline.com+OR+site%3Alivemint.com+OR+site%3Afinancialexpress.com%29+AND+%28%22spices%22+OR+%22dehydrated%22+OR+%22banana+powder%22+OR+%22moringa%22+OR+%22turmeric%22+OR+%22food+processing%22+OR+%22PMFME%22+OR+%22FSSAI%22+OR+%22DGFT%22%29+2026-12-30&filters=ex1%3A%22ez1%22 200
+2026-12-30 09:51:52,087 - INFO - Tavily Search: '(site:economictimes.indiatimes.com OR site:business-standard.com OR site:thehindubusinessline.com) AND ("agri export" OR "commodity prices" OR "mandi price" OR "container freight" OR "exim") 2026-12-30'
+2026-12-30 09:51:52,142 - ERROR - Tavily search failed for '(site:economictimes.indiatimes.com OR site:business-standard.com OR site:thehindubusinessline.com) AND ("agri export" OR "commodity prices" OR "mandi price" OR "container freight" OR "exim") 2026-12-30': 432 Client Error:  for url: https://api.tavily.com/search. Falling back to DuckDuckGo.
+2026-12-30 09:51:52,142 - INFO - DuckDuckGo Search: '(site:economictimes.indiatimes.com OR site:business-standard.com OR site:thehindubusinessline.com) AND ("agri export" OR "commodity prices" OR "mandi price" OR "container freight" OR "exim") 2026-12-30'
+2026-12-30 09:51:52,207 - INFO - response: https://www.bing.com/search?q=%28site%3Aeconomictimes.indiatimes.com+OR+site%3Abusiness-standard.com+OR+site%3Athehindubusinessline.com%29+AND+%28%22agri+export%22+OR+%22commodity+prices%22+OR+%22mandi+price%22+OR+%22container+freight%22+OR+%22exim%22%29+2026-12-30&filters=ex1%3A%22ez1%22 200
+2026-12-30 09:51:53,252 - INFO - Tavily Search: '("AI tool Indian exporter" OR "AI market research tool export" OR "AI buyer discovery" OR "AI production planning" OR "AI lab management" OR "AI factory compliance") 2026'
+2026-12-30 09:51:53,316 - ERROR - Tavily search failed for '("AI tool Indian exporter" OR "AI market research tool export" OR "AI buyer discovery" OR "AI production planning" OR "AI lab management" OR "AI factory compliance") 2026': 432 Client Error:  for url: https://api.tavily.com/search. Falling back to DuckDuckGo.
+2026-12-30 09:51:53,316 - INFO - DuckDuckGo Search: '("AI tool Indian exporter" OR "AI market research tool export" OR "AI buyer discovery" OR "AI production planning" OR "AI lab management" OR "AI factory compliance") 2026'
+2026-12-30 09:51:53,378 - INFO - response: https://www.bing.com/search?q=%28%22AI+tool+Indian+exporter%22+OR+%22AI+market+research+tool+export%22+OR+%22AI+buyer+discovery%22+OR+%22AI+production+planning%22+OR+%22AI+lab+management%22+OR+%22AI+factory+compliance%22%29+2026&filters=ex1%3A%22ez1%22 200
+2026-12-30 09:51:54,458 - INFO - Retrieved & cleaned 39631 chars of broad web search results.
+2026-12-30 09:51:54,459 - INFO - Fetching real-time verified exchange rates from open.er-api.com...
+2026-12-30 09:51:54,757 - INFO - Verified exchange rates - USD/INR: 93.6310, EUR/INR: 99.7254
+2026-12-30 09:51:54,757 - INFO - [Step 4/5] Synthesizing Intelligence with Gemini API...
+2026-12-30 09:51:54,758 - INFO - Attempting daily digest compilation using OpenAI (gpt-4o-mini)...
+2026-12-30 09:51:55,655 - WARNING - OpenAI API call failed: 429 Client Error: Too Many Requests for url: https://api.openai.com/v1/chat/completions. Falling back to Google Gemini...
+2026-12-30 09:51:55,656 - INFO - Attempting daily digest compilation using Google Gemini (gemini-3.6-flash) (Attempt 1/3)...
+2026-12-30 09:52:34,978 - INFO - Gemini compilation successful!
+2026-12-30 09:52:34,979 - INFO - Updated active_events.json with 3 active events.
+2026-12-30 09:52:34,979 - INFO - Updated shown_tools.json. Total shown tools: 180
+2026-12-30 09:52:34,981 - INFO - Updated shown_intel.json. Total shown intel URLs: 769
+2026-12-30 09:52:34,981 - INFO - Saved completed markdown digest to /home/runner/work/businessmonitor/businessmonitor/data/2026-12-30/digest.md
+2026-12-30 09:52:34,982 - INFO - [Step 5/5] Delivering Digest Briefing Email...
+2026-12-30 09:52:34,982 - INFO - Sending daily intelligence email to yogeshgujar@gmail.com...
+2026-12-30 09:52:36,097 - INFO - Email delivered successfully!
+2026-12-30 09:52:36,097 - INFO - ============================================================
+2026-12-30 09:52:36,097 - INFO - SUPAB EXPORTS - CLOUD DAILY DIGEST PIPELINE COMPLETED
+2026-12-30 09:52:36,097 - INFO - ============================================================
